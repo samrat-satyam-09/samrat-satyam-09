@@ -40,16 +40,25 @@ jobs:
           ref: refs/heads/main
 
       - name: Run Lighthouse audit on softcoding.vercel.app
+        continue-on-error: true
         run: |
           CHROME_BIN=$(command -v google-chrome || command -v chromium-browser || command -v chromium)
-          CHROME_PATH="$CHROME_BIN" npx --yes lighthouse@12 https://softcoding.vercel.app/ \
-            --output=json \
-            --output-path=/tmp/lighthouse.json \
-            --chrome-flags="--headless=new --no-sandbox --disable-gpu" \
-            --only-categories=performance,accessibility,best-practices,seo \
-            --max-wait-for-load=45000 \
-            --quiet
-          python3 .github/scripts/render_pagespeed.py /tmp/lighthouse.json assets/pagespeed.svg "https://softcoding.vercel.app/"
+          for attempt in 1 2; do
+            rm -f /tmp/lighthouse.json
+            CHROME_PATH="$CHROME_BIN" npx --yes lighthouse@12 https://softcoding.vercel.app/ \
+              --output=json \
+              --output-path=/tmp/lighthouse.json \
+              --chrome-flags="--headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --disable-background-timer-throttling" \
+              --only-categories=performance,accessibility,best-practices,seo \
+              --max-wait-for-load=45000 \
+              --quiet && break || echo "Lighthouse attempt $attempt failed, retrying..."
+            sleep 3
+          done
+          if [ -s /tmp/lighthouse.json ]; then
+            python3 .github/scripts/render_pagespeed.py /tmp/lighthouse.json assets/pagespeed.svg "https://softcoding.vercel.app/"
+          else
+            echo "Skipping pagespeed.svg update due to missing Lighthouse report."
+          fi
 
       - name: Generate GitHub Analytics SVGs
         env:
