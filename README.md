@@ -306,9 +306,5 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1116,50:1f6feb,100:3fb950&height=115&section=footer&text=Thanks%20for%20visiting!%20Star%20a%20repo%20if%20you%20like%20my%20work&fontColor=c9d1d9&fontSize=16&fontAlignY=72&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f6f8fa,50:0969da,100:1a7f37&height=115&section=footer&text=Thanks%20for%20visiting!%20Star%20a%20repo%20if%20you%20like%20my%20work&fontColor=1f2328&fontSize=16&fontAlignY=72&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1116,50:1f6feb,100:3fb950&height=115&section=footer&text=Thanks%20for%20visiting!%20Star%20a%20repo%20if%20you%20like%20my%20work&fontColor=c9d1d9&fontSize=16&fontAlignY=72&animation=fadeIn" alt="Animated Wave Footer" width="100%" />
-  </picture>
+  <img src="./assets/footer-wave.svg" alt="Animated Wave Footer" width="100%" />
 </p>
