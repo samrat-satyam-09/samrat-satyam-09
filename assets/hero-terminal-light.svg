@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
   <defs>
     <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
-      <stop offset="70%" stop-color="#1a7f37" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0969da" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#e5e7eb" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#d0d7de" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#d0d7de" stop-opacity="0.55"/>
     </linearGradient>
 
     <clipPath id="portraitBoxClip">
@@ -203,7 +203,7 @@
       </g>
       <g class="scan-line">
         <rect x="596" y="15" width="303" height="24" fill="url(#scanBeam)"/>
-        <line x1="596" y1="39" x2="899" y2="39" stroke="#0969da" stroke-width="1.5" stroke-opacity="0.85"/>
+        <line x1="596" y1="39" x2="899" y2="39" stroke="#1f2328" stroke-width="1.5" stroke-opacity="0.85"/>
       </g>
     </g>
   </g>
