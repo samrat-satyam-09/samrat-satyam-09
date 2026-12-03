@@ -1,0 +1,39 @@
+name: Generate Live Metrics Overview
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/metrics.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate PageSpeed Insights & Isometric Contributions Calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          filename: assets/metrics-overview.svg
+          committer_branch: main
+          base: ""
+          config_timezone: Asia/Kolkata
+          config_output: svg
+          plugin_pagespeed: yes
+          plugin_pagespeed_url: https://softcoding.vercel.app/
+          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
+          plugin_pagespeed_detailed: no
+          plugin_pagespeed_screenshot: no
+          plugin_pagespeed_pwa: no
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year

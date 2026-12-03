@@ -24,6 +24,18 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/metrics-overview.svg" alt="PageSpeed Insights & Isometric Contributions Calendar" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" alt="divider" width="100%" />
+  </picture>
+</p>
+
 ### Skills & Overview
 
 <p align="center">
