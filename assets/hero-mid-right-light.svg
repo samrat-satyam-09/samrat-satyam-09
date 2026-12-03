@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="639" height="32" viewBox="261 176 639 32" fill="none">
+  <defs>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#1a7f37" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="portraitBoxClip"><rect x="596" y="176" width="303" height="32"/></clipPath>
+    <clipPath id="scanRevealClip">
+      <rect x="596" y="176" width="303" height="0">
+        <animate attributeName="height" from="0" to="32" dur="0.31s" begin="1.32s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    @keyframes scanMid {
+      0%, 25.3% { transform: translateY(0px); opacity: 0; }
+      25.4% { transform: translateY(0px); opacity: 1; }
+      31.3% { transform: translateY(32px); opacity: 1; }
+      32%, 100% { transform: translateY(32px); opacity: 0; }
+    }
+    .scan-line { animation: scanMid 5.2s linear infinite; }
+  </style>
+  <rect x="261" y="176" width="638" height="32" fill="#FFFFFF"/>
+  <line x1="595" y1="176" x2="595" y2="208" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+  <g clip-path="url(#portraitBoxClip)">
+    <g clip-path="url(#scanRevealClip)">
+      <text x="601" y="179.15" text-anchor="start" xml:space="preserve" fill="#24292f" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,|;;;;;;;;;;;;;;;;,;lwmwwwqN@@@@@@@%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="186.0" text-anchor="start" xml:space="preserve" fill="#24292f" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%HMNNWWggWggkkbbpqmj|!!|wH@@@%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="192.85" text-anchor="start" xml:space="preserve" fill="#24292f" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;M|!|ljwwwj|;,''''.|H@@%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="199.7" text-anchor="start" xml:space="preserve" fill="#24292f" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@Nj;;;;;;;;;....;''m%@%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="206.55" text-anchor="start" xml:space="preserve" fill="#24292f" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%@M@kj.......;;;;'.lbM@@@#%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="scan-line">
+      <rect x="596" y="152" width="303" height="24" fill="url(#scanBeam)"/>
+      <line x1="596" y1="176" x2="899" y2="176" stroke="#0969da" stroke-width="1.5" stroke-opacity="0.85"/>
+    </g>
+  </g>
+  <line x1="899" y1="176" x2="899" y2="208" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>
