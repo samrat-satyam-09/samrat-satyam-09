@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/workflows/metrics.yml"
+      - ".github/scripts/render_pagespeed.py"
       - "README.md"
 
 permissions:
@@ -19,21 +20,39 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate PageSpeed Insights & Isometric Contributions Calendar
+      - name: Generate Isometric Contributions Calendar
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
-          filename: assets/metrics-overview.svg
+          filename: assets/isocalendar.svg
           committer_branch: main
           base: ""
           config_timezone: Asia/Kolkata
           config_output: svg
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://softcoding.vercel.app/
-          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
-          plugin_pagespeed_detailed: no
-          plugin_pagespeed_screenshot: no
-          plugin_pagespeed_pwa: no
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Run Lighthouse audit on softcoding.vercel.app
+        run: |
+          CHROME_BIN=$(command -v google-chrome || command -v chromium-browser || command -v chromium)
+          CHROME_PATH="$CHROME_BIN" npx --yes lighthouse@12 https://softcoding.vercel.app/ \
+            --output=json \
+            --output-path=/tmp/lighthouse.json \
+            --chrome-flags="--headless=new --no-sandbox --disable-gpu" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --max-wait-for-load=45000 \
+            --quiet
+          python3 .github/scripts/render_pagespeed.py /tmp/lighthouse.json assets/pagespeed.svg "https://softcoding.vercel.app/"
+
+      - name: Commit updated PageSpeed SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pagespeed.svg
+          git diff --staged --quiet || (git commit -m "chore: update PageSpeed Insights overview" && git push)

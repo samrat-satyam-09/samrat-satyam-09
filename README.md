@@ -25,7 +25,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/metrics-overview.svg" alt="PageSpeed Insights & Isometric Contributions Calendar" />
+  <img src="./assets/pagespeed.svg" alt="PageSpeed Insights — softcoding.vercel.app" />
+  <br />
+  <img src="./assets/isocalendar.svg" alt="Isometric Contributions Calendar" />
 </p>
 
 <p align="center">
