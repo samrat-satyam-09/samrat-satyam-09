@@ -1,36 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#3fb950" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.55"/>
     </linearGradient>
 
-    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#58a6ff"/>
-      <stop offset="50%" stop-color="#3fb950"/>
-      <stop offset="100%" stop-color="#a371f7"/>
-    </linearGradient>
+    <clipPath id="portraitBoxClip">
+      <rect x="596" y="39" width="303" height="270"/>
+    </clipPath>
 
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#58a6ff"/>
-      <stop offset="50%" stop-color="#3fb950"/>
-      <stop offset="100%" stop-color="#a371f7"/>
-    </linearGradient>
-
-    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbGreen" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="blueprintGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1b2333" stroke-width="0.8"/>
-    </pattern>
+    <clipPath id="scanRevealClip">
+      <rect x="596" y="39" width="303" height="0">
+        <animate attributeName="height" from="0" to="270" dur="2.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
 
     <pattern id="samratWeave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
       <rect width="8" height="8" fill="#121824"/>
@@ -40,12 +24,6 @@
       <circle cx="2.2" cy="6.2" r="0.85" fill="#484f58"/>
       <animateTransform attributeName="patternTransform" type="translate" values="0,0; 8,8; 0,0" dur="9s" repeatCount="indefinite" additive="sum"/>
     </pattern>
-
-    <linearGradient id="samratShine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
 
     <clipPath id="cardClip">
       <rect x="1" y="1" width="898" height="308" rx="16"/>
@@ -57,10 +35,6 @@
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .slab { font-family: 'American Typewriter', 'Rockwell', 'Courier New', Georgia, serif; }
 
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.85); }
-    }
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
@@ -81,82 +55,46 @@
       0%, 45% { opacity: 0; transform: translateY(6px); }
       100% { opacity: 1; transform: translateY(0); }
     }
-    @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+    @keyframes portraitScan {
+      0% { transform: translateY(0px); opacity: 1; }
+      50% { transform: translateY(270px); opacity: 1; }
+      52%, 100% { transform: translateY(270px); opacity: 0; }
     }
-    @keyframes spinRev {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes floatOrb {
-      0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(12px, -10px); }
-    }
-    @keyframes borderTrace {
-      0% { stroke-dashoffset: 2420; }
-      100% { stroke-dashoffset: 0; }
-    }
-    @keyframes eq1 { 0%, 100% { height: 10px; y: 244px; } 50% { height: 22px; y: 232px; } }
-    @keyframes eq2 { 0%, 100% { height: 18px; y: 236px; } 50% { height: 8px; y: 246px; } }
-    @keyframes eq3 { 0%, 100% { height: 12px; y: 242px; } 50% { height: 26px; y: 228px; } }
-    @keyframes eq4 { 0%, 100% { height: 22px; y: 232px; } 50% { height: 11px; y: 243px; } }
-    @keyframes eq5 { 0%, 100% { height: 14px; y: 240px; } 50% { height: 24px; y: 230px; } }
 
-    .orb1 { animation: floatOrb 7s ease-in-out infinite; }
-    .orb2 { animation: floatOrb 9s ease-in-out infinite reverse; }
-    .status-dot { transform-origin: 786px 20px; animation: pulseDot 1.8s ease-in-out infinite; }
     .cursor { animation: blink 1s step-end infinite; }
     .line1 { animation: fadeSlide1 0.7s ease-out forwards; }
     .line2 { animation: fadeSlide2 1.1s ease-out forwards; }
     .line3 { animation: fadeSlide3 1.5s ease-out forwards; }
     .line4 { animation: fadeSlide4 1.9s ease-out forwards; }
-    .ring-outer { transform-origin: 740px 140px; animation: spinSlow 14s linear infinite; }
-    .ring-inner { transform-origin: 740px 140px; animation: spinRev 9s linear infinite; }
-    .glow-frame { stroke-dasharray: 260 2160; animation: borderTrace 6s linear infinite; }
-
-    .bar1 { animation: eq1 1.1s ease-in-out infinite; }
-    .bar2 { animation: eq2 0.9s ease-in-out infinite; }
-    .bar3 { animation: eq3 1.3s ease-in-out infinite; }
-    .bar4 { animation: eq4 1.0s ease-in-out infinite; }
-    .bar5 { animation: eq5 1.2s ease-in-out infinite; }
+    .scan-line { animation: portraitScan 5.2s linear infinite; }
   </style>
 
-  <!-- Base Card -->
+  <!-- Base Card (Solid Clean Background, No Pattern/Shadow) -->
   <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#bgGrad)"/>
-    <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#blueprintGrid)"/>
+    <rect x="1" y="1" width="898" height="308" rx="16" fill="#0D1116"/>
 
-    <!-- Ambient Orbs -->
-    <circle class="orb1" cx="730" cy="135" r="155" fill="url(#orbBlue)"/>
-    <circle class="orb2" cx="190" cy="240" r="145" fill="url(#orbGreen)"/>
+    <!-- Top Terminal Header -->
+    <rect x="1" y="1" width="898" height="38" fill="#02040A"/>
+    <line x1="1" y1="39" x2="899" y2="39" stroke="#30363D" stroke-width="1"/>
 
-    <!-- Top Terminal Chrome -->
-    <rect x="1" y="1" width="898" height="38" fill="#161b22" opacity="0.95"/>
-    <line x1="1" y1="39" x2="899" y2="39" stroke="#30363d" stroke-width="1"/>
-
-    <!-- Window Controls -->
-    <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
-    <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
-    <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+    <!-- GitHub Logo on Left -->
+    <g transform="translate(18, 10) scale(1.2)">
+      <path fill="#f0f6fc" fill-rule="evenodd" clip-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+    </g>
 
     <!-- Titlebar Text -->
     <text x="450" y="24" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">
       samrat@soft-coding — zsh — ~/github/samrat-satyam-09
     </text>
 
-    <!-- Live Online Badge -->
-    <rect x="772" y="10" width="106" height="20" rx="10" fill="#0d1117" stroke="#238636" stroke-width="1"/>
-    <circle class="status-dot" cx="786" cy="20" r="4" fill="#3fb950"/>
-    <text x="797" y="24" fill="#3fb950" font-size="10.5" font-weight="600" class="mono">ONLINE</text>
+    <!-- Plain Status Text -->
+    <text x="878" y="24" text-anchor="end" fill="#8b949e" font-size="11" font-weight="600" class="mono">STATUS: <tspan fill="#3fb950">READY</tspan></text>
 
-    <!-- Left Terminal Body -->
+    <!-- Left Terminal Body (No Username Pill) -->
     <g class="line1">
       <text x="32" y="74" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
       <text x="50" y="74" fill="#8b949e" font-size="14" class="mono">whoami</text>
       <text x="32" y="124" fill="url(#samratWeave)" stroke="#e6edf3" stroke-width="1.35" stroke-linejoin="round" font-size="46" font-weight="900" letter-spacing="4" class="slab">SAMRAT</text>
-      <rect x="294" y="96" width="146" height="24" rx="6" fill="#1f6feb" fill-opacity="0.16" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="367" y="112" text-anchor="middle" fill="#58a6ff" font-size="12" font-weight="600" class="mono">@samrat-satyam-09</text>
     </g>
 
     <g class="line2">
@@ -184,35 +122,58 @@
     <text x="50" y="282" fill="#8b949e" font-size="14" class="mono">ready to build</text>
     <rect class="cursor" x="172" y="269" width="9" height="16" rx="1.5" fill="#58a6ff"/>
 
-    <!-- Vertical HUD Separator -->
-    <line x1="595" y1="60" x2="595" y2="286" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+    <!-- Vertical Dotted Divider -->
+    <line x1="595" y1="39" x2="595" y2="309" stroke="#30363D" stroke-width="1" stroke-dasharray="4 4"/>
 
-    <!-- Right HUD Panel -->
-    <rect x="618" y="60" width="252" height="226" rx="12" fill="#0d1117" fill-opacity="0.72" stroke="#30363d" stroke-width="1"/>
-
-    <!-- Rotating Orbital Rings -->
-    <circle cx="740" cy="140" r="54" stroke="#21262d" stroke-width="2"/>
-    <circle class="ring-outer" cx="740" cy="140" r="54" stroke="url(#ringGrad)" stroke-width="2.5" stroke-dasharray="95 55 30 60" stroke-linecap="round"/>
-    <circle class="ring-inner" cx="740" cy="140" r="41" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="45 30" stroke-linecap="round"/>
-
-    <!-- Center Emblem -->
-    <text x="740" y="147" text-anchor="middle" fill="#f0f6fc" font-size="20" font-weight="700" class="mono">&lt;/&gt;</text>
-
-    <!-- Equalizer & Telemetry Footer inside HUD -->
-    <text x="638" y="218" fill="#8b949e" font-size="11" class="mono">SYS_PULSE</text>
-    <text x="850" y="218" text-anchor="end" fill="#3fb950" font-size="11" font-weight="600" class="mono">ACTIVE</text>
-
-    <rect class="bar1" x="638" y="244" width="6" height="10" rx="2" fill="#58a6ff"/>
-    <rect class="bar2" x="649" y="236" width="6" height="18" rx="2" fill="#3fb950"/>
-    <rect class="bar3" x="660" y="242" width="6" height="12" rx="2" fill="#58a6ff"/>
-    <rect class="bar4" x="671" y="232" width="6" height="22" rx="2" fill="#a371f7"/>
-    <rect class="bar5" x="682" y="240" width="6" height="14" rx="2" fill="#3fb950"/>
-
-    <text x="704" y="243" fill="#c9d1d9" font-size="11.5" font-weight="600" class="mono">MERN · TS · Next.js</text>
-    <text x="704" y="260" fill="#8b949e" font-size="10.5" class="mono">softcoding.vercel.app</text>
+    <!-- Borderless Full Right-Area ASCII Portrait Rendered by Laser Scan -->
+    <g clip-path="url(#portraitBoxClip)">
+      <g clip-path="url(#scanRevealClip)">
+      <text x="601" y="49.0" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;'';l&#160;&#160;:l&#160;mpq:.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="55.85" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;lqbgHMWgM##MMMNNbbkpqmjlm&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="62.7" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;g#%@@@@%@%%#MNHHHHHH####MHNkpblw&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="69.55" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;p@@@@@@@@%%###MMHM#%@@%%#MMHHNNgbkp&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="76.4" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;b@@@@@@@@@@@@%###MMMMMM####MHM%%Hgkbpq&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="83.25" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.lW@@kw::q#@@@@@%##MMMM#%%MHHMHH#%MHNWgkpb&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="90.1" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;pNM|;;;;;;;'wH@@@@@%%##MHM#%%%@%#%%M#MHHNgW&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="96.95" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@H;;.......;;.g@@@@@@@@%#MMMM#@@%#%#####MHH&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="103.8" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,;.;;;;;;;...;'|g@@@%%%%@@%%%##%%%#%%%%%#%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="110.65" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;M,;;.mppml,;;..;'!H@@@%#%%%%%M####%%%###%MN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="117.5" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;kkN%lbkqpgM@gw|!j,;'l#@@%#%%%%%%%%##M#%%%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="124.35" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,;;;,MHwwmb@#qj;::,.;'k@%%%%%%%%%%%%%%%%%%%@@&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="131.2" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,;..jj@@HNM@@j,;;,,,,j:@@@@@@@@@@@%#%%%%%%%#%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="138.05" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,|;;;..jq@@@@@|;;;.....jl@@@@@@@@@@@@@%###%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="144.9" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,kqwj..;;',,;;.......j'%@#kwll!,''|M@%###%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="151.75" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,:!j;...;;;.....,,,jjNN';;;''';.''p@@%%##%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="158.6" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,:;!jjj......,,,,,,j;j;;......;;'b@@%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="165.45" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,;;;;;,........,,,,:,,..;;;;;'|g@@@@%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="172.3" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,...............,,;;:;.:;|||b@@@@@@@@%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="179.15" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;,|;;;;;;;;;;;;;;;;,;lwmwwwqN@@@@@@@%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="186.0" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%HMNNWWggWggkkbbpqmj|!!|wH@@@%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="192.85" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;M|!|ljwwwj|;,''''.|H@@%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="199.7" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@Nj;;;;;;;;;....;''m%@%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="206.55" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%@M@kj.......;;;;'.lbM@@@#%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="213.4" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%%%%@#%W';;;;;;';mW%@@@@@@@%###&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="220.25" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@@%%%%%@%%@Hm|jbH@@@@@@@@@@@%%%######%%%#%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="227.1" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;##@@%%%%%%%%%#@@@@@@@@@@@@%%%%%%%%%%%%%###%%%%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="233.95" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Wq#@%%%%%#%MMM@@@@@@%%%%##%###%%%%%%%%%####%%%%@&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="240.8" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@@@%%%%%%%%%%@%%%%%%##%%%%%##%%%%%%%%%%%####%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="247.65" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@@@@%%%%%%@@%%%%%%%%%@@@@@@@%#%%%%%%%%%%%%##MM&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="254.5" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%@%%%%#HM%%%%%%%%@@@@@@%%@@%%%%%%%%%%%%%%%%%%##&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="261.35" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%%%%%%HM%%%%%%%%%%%%%%%%%%@%%%%@%%%%%%%%%%%%%%##&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="268.2" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="275.05" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@%%%%MM%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="281.9" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%%%##%%%%%%%%%%%@@%%%%%%%%%%%%%%%%%%%%%%%%%%%@%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="288.75" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;%%%%%%@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%@@%%%%%%%%%%%%%%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="295.6" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;%%%@@%%@@%%%%#%%%%%%%%%%%%%@%%%%%%%%%%%%%%%%%@@@%%%%%%%%%%%%%%%@&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="601" y="302.45" text-anchor="start" xml:space="preserve" fill="#d0d7de" font-size="6.95" class="mono">&#160;@@%%%%%@%%%%%M%%%%%%%%%%%%@@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%@&#160;&#160;&#160;&#160;&#160;</text>
+      </g>
+      <g class="scan-line">
+        <rect x="596" y="15" width="303" height="24" fill="url(#scanBeam)"/>
+        <line x1="596" y1="39" x2="899" y2="39" stroke="#58a6ff" stroke-width="1.5" stroke-opacity="0.85"/>
+      </g>
+    </g>
   </g>
 
-  <!-- Crisp Outer Border + Animated Beam -->
-  <rect x="1" y="1" width="898" height="308" rx="16" stroke="#30363d" stroke-width="1.2"/>
-  <rect class="glow-frame" x="1" y="1" width="898" height="308" rx="16" stroke="url(#borderGlow)" stroke-width="2"/>
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="898" height="308" rx="16" stroke="#30363D" stroke-width="1.2"/>
 </svg>

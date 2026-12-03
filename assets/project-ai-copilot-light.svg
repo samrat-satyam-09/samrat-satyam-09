@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="168" viewBox="0 0 285 168" fill="none">
+  <defs>
+    <linearGradient id="accentSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="cClip"><rect x="1" y="1" width="283" height="166" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes scanTop { 0% { transform: translateX(-140px); } 100% { transform: translateX(285px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .top-beam { animation: scanTop 3.4s ease-in-out infinite 0s; }
+    .lang-dot { animation: dotPulse 1.8s ease-in-out infinite 0s; }
+  </style>
+  <g clip-path="url(#cClip)">
+    <rect x="1" y="1" width="283" height="166" rx="12" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="285" height="3" fill="#eaeef2"/>
+    <rect class="top-beam" x="0" y="0" width="140" height="3" fill="url(#accentSweep)"/>
+
+    <rect x="18" y="18" width="28" height="28" rx="7" fill="#0969da" fill-opacity="0.10" stroke="#0969da" stroke-opacity="0.4"/>
+    <text x="32" y="36" text-anchor="middle" fill="#0969da" font-size="13" font-weight="700" class="mono">AI</text>
+    <text x="56" y="31" fill="#1f2328" font-size="14.5" font-weight="700" class="sans">AI-Career-Co-Pilot</text>
+    <text x="56" y="45" fill="#57606a" font-size="10.5" class="mono">samrat-satyam-09/repo</text>
+
+    <text x="18" y="76" fill="#424a53" font-size="12" class="sans">AI-powered career guidance and</text>
+    <text x="18" y="94" fill="#424a53" font-size="12" class="sans">developer productivity assistant.</text>
+
+    <line x1="18" y1="118" x2="267" y2="118" stroke="#eaeef2" stroke-width="1"/>
+    <circle class="lang-dot" cx="24" cy="141" r="4.5" fill="#3178c6"/>
+    <text x="35" y="145" fill="#424a53" font-size="11.5" font-weight="600" class="mono">TypeScript</text>
+
+    <rect x="171" y="129" width="96" height="23" rx="6" fill="#0969da" fill-opacity="0.10" stroke="#0969da" stroke-opacity="0.4"/>
+    <text x="219" y="144" text-anchor="middle" fill="#0969da" font-size="11" font-weight="600" class="mono">View Repo ↗</text>
+  </g>
+  <rect x="1" y="1" width="283" height="166" rx="12" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>

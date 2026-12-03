@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="285" height="168" viewBox="0 0 285 168" fill="none">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="285" y2="168" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#151c26"/>
-    </linearGradient>
     <linearGradient id="accentSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#a371f7" stop-opacity="0.2"/>
       <stop offset="50%" stop-color="#a371f7" stop-opacity="1"/>
@@ -14,39 +10,30 @@
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    @keyframes scanTop {
-      0% { transform: translateX(-140px); }
-      100% { transform: translateX(285px); }
-    }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
-    .top-beam { animation: scanTop 4.0s ease-in-out infinite 1s; }
-    .lang-dot { animation: dotPulse 1.8s ease-in-out infinite 0.6s; }
+    @keyframes scanTop { 0% { transform: translateX(-140px); } 100% { transform: translateX(285px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .top-beam { animation: scanTop 3.4s ease-in-out infinite 1s; }
+    .lang-dot { animation: dotPulse 1.8s ease-in-out infinite 1s; }
   </style>
   <g clip-path="url(#cClip)">
-    <rect x="1" y="1" width="283" height="166" rx="12" fill="url(#cardBg)"/>
+    <rect x="1" y="1" width="283" height="166" rx="12" fill="#0D1116"/>
     <rect x="0" y="0" width="285" height="3" fill="#21262d"/>
     <rect class="top-beam" x="0" y="0" width="140" height="3" fill="url(#accentSweep)"/>
 
-    <!-- Repo Icon & Header -->
-    <rect x="18" y="18" width="28" height="28" rx="7" fill="#8957e5" fill-opacity="0.2" stroke="#a371f7" stroke-opacity="0.45"/>
-    <text x="32" y="36" text-anchor="middle" fill="#d2a8ff" font-size="13" font-weight="700" class="mono">BP</text>
+    <rect x="18" y="18" width="28" height="28" rx="7" fill="#a371f7" fill-opacity="0.18" stroke="#a371f7" stroke-opacity="0.4"/>
+    <text x="32" y="36" text-anchor="middle" fill="#a371f7" font-size="13" font-weight="700" class="mono">BP</text>
     <text x="56" y="31" fill="#f0f6fc" font-size="14.5" font-weight="700" class="sans">Blog-Post</text>
     <text x="56" y="45" fill="#8b949e" font-size="10.5" class="mono">samrat-satyam-09/repo</text>
 
-    <!-- Description -->
     <text x="18" y="76" fill="#c9d1d9" font-size="12" class="sans">Full-featured modern blog publishing</text>
     <text x="18" y="94" fill="#c9d1d9" font-size="12" class="sans">and content management web app.</text>
 
-    <!-- Tech & CTA -->
-    <line x1="18" y1="118" x2="267" y2="118" stroke="#21262d" stroke-width="1"/>
+    <line x1="18" y1="118" x2="267" y2="118" stroke="#21262D" stroke-width="1"/>
     <circle class="lang-dot" cx="24" cy="141" r="4.5" fill="#f1e05a"/>
     <text x="35" y="145" fill="#c9d1d9" font-size="11.5" font-weight="600" class="mono">JavaScript</text>
 
-    <rect x="171" y="129" width="96" height="23" rx="6" fill="#8957e5" fill-opacity="0.18" stroke="#a371f7" stroke-opacity="0.45"/>
-    <text x="219" y="144" text-anchor="middle" fill="#d2a8ff" font-size="11" font-weight="600" class="mono">View Repo ↗</text>
+    <rect x="171" y="129" width="96" height="23" rx="6" fill="#a371f7" fill-opacity="0.18" stroke="#a371f7" stroke-opacity="0.4"/>
+    <text x="219" y="144" text-anchor="middle" fill="#a371f7" font-size="11" font-weight="600" class="mono">View Repo ↗</text>
   </g>
-  <rect x="1" y="1" width="283" height="166" rx="12" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="283" height="166" rx="12" stroke="#30363D" stroke-width="1.2"/>
 </svg>

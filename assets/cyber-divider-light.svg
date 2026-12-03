@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="18" viewBox="0 0 900 18" fill="none">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#0969da" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#1a7f37" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="track">
+      <rect x="0" y="8" width="900" height="2" rx="1"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes sweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(920px); }
+    }
+    .scanner { animation: sweep 3.6s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="8" width="900" height="2" rx="1" fill="#d0d7de"/>
+  <g clip-path="url(#track)">
+    <rect class="scanner" x="0" y="7" width="260" height="4" rx="2" fill="url(#beam)"/>
+  </g>
+</svg>

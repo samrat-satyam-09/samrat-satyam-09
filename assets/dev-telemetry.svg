@@ -1,93 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none">
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="440" y2="226" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#131923"/>
-    </linearGradient>
     <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="barClip1"><rect x="24" y="74" width="356" height="8" rx="4"/></clipPath>
-    <clipPath id="barClip2"><rect x="24" y="114" width="340" height="8" rx="4"/></clipPath>
-    <clipPath id="barClip3"><rect x="24" y="154" width="318" height="8" rx="4"/></clipPath>
-    <clipPath id="barClip4"><rect x="24" y="194" width="286" height="8" rx="4"/></clipPath>
+    <clipPath id="panelL"><rect x="1" y="1" width="438" height="224" rx="12"/></clipPath>
+    <clipPath id="panelR"><rect x="461" y="1" width="438" height="224" rx="12"/></clipPath>
+    <clipPath id="barClip1"><rect x="24" y="76" width="356" height="8" rx="4"/></clipPath>
+    <clipPath id="barClip2"><rect x="24" y="116" width="340" height="8" rx="4"/></clipPath>
+    <clipPath id="barClip3"><rect x="24" y="156" width="318" height="8" rx="4"/></clipPath>
+    <clipPath id="barClip4"><rect x="24" y="196" width="286" height="8" rx="4"/></clipPath>
   </defs>
-
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-
     @keyframes grow1 { from { width: 0px; } to { width: 356px; } }
     @keyframes grow2 { from { width: 0px; } to { width: 340px; } }
     @keyframes grow3 { from { width: 0px; } to { width: 318px; } }
     @keyframes grow4 { from { width: 0px; } to { width: 286px; } }
-    @keyframes shimmer {
-      0% { transform: translateX(-120px); }
-      100% { transform: translateX(420px); }
-    }
-    @keyframes pulseLed {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
-    }
-
+    @keyframes shimmer { 0% { transform: translateX(-120px); } 100% { transform: translateX(420px); } }
     .fill1 { animation: grow1 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .fill2 { animation: grow2 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .fill3 { animation: grow3 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .fill4 { animation: grow4 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .shine { animation: shimmer 2.8s ease-in-out infinite; }
-    .led { animation: pulseLed 2s ease-in-out infinite; }
   </style>
 
-  <!-- Left Panel: Skill Telemetry -->
-  <rect x="1" y="1" width="438" height="224" rx="12" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.2"/>
-  <circle class="led" cx="24" cy="24" r="4.5" fill="#58a6ff"/>
-  <text x="38" y="28" fill="#c9d1d9" font-size="13" font-weight="700" class="mono">SKILL_TELEMETRY.SYS</text>
-  <text x="416" y="28" text-anchor="end" fill="#3fb950" font-size="11" class="mono">LIVE</text>
-  <line x1="20" y1="42" x2="418" y2="42" stroke="#21262d" stroke-width="1"/>
+  <!-- Left Panel -->
+  <g clip-path="url(#panelL)">
+    <rect x="1" y="1" width="438" height="224" rx="12" fill="#0D1116"/>
+    <rect x="1" y="1" width="438" height="38" fill="#02040A"/>
+    <line x1="1" y1="39" x2="439" y2="39" stroke="#21262D" stroke-width="1"/>
+    <text x="24" y="24" fill="#c9d1d9" font-size="12.5" font-weight="700" class="mono">SKILL_TELEMETRY.SYS</text>
+    <text x="416" y="24" text-anchor="end" fill="#3fb950" font-size="11" font-weight="600" class="mono">LIVE</text>
 
-  <!-- Metric 1 -->
-  <text x="24" y="65" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Frontend &amp; Modern UI (React / Next.js)</text>
-  <text x="416" y="65" text-anchor="end" fill="#58a6ff" font-size="11.5" font-weight="600" class="mono">92%</text>
-  <rect x="24" y="74" width="392" height="8" rx="4" fill="#21262d"/>
-  <rect class="fill1" x="24" y="74" width="356" height="8" rx="4" fill="#58a6ff"/>
-  <g clip-path="url(#barClip1)"><rect class="shine" x="24" y="74" width="90" height="8" fill="url(#shimmerGrad)"/></g>
+    <text x="24" y="66" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Frontend &amp; Modern UI (React / Next.js)</text>
+    <text x="416" y="66" text-anchor="end" fill="#58a6ff" font-size="11.5" font-weight="600" class="mono">92%</text>
+    <rect x="24" y="76" width="392" height="8" rx="4" fill="#21262d"/>
+    <rect class="fill1" x="24" y="76" width="356" height="8" rx="4" fill="#58a6ff"/>
+    <g clip-path="url(#barClip1)"><rect class="shine" x="24" y="76" width="90" height="8" fill="url(#shimmerGrad)"/></g>
 
-  <!-- Metric 2 -->
-  <text x="24" y="105" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">JavaScript &amp; TypeScript Architecture</text>
-  <text x="416" y="105" text-anchor="end" fill="#3fb950" font-size="11.5" font-weight="600" class="mono">88%</text>
-  <rect x="24" y="114" width="392" height="8" rx="4" fill="#21262d"/>
-  <rect class="fill2" x="24" y="114" width="340" height="8" rx="4" fill="#3fb950"/>
-  <g clip-path="url(#barClip2)"><rect class="shine" x="24" y="114" width="90" height="8" fill="url(#shimmerGrad)"/></g>
+    <text x="24" y="106" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">JavaScript &amp; TypeScript Architecture</text>
+    <text x="416" y="106" text-anchor="end" fill="#3fb950" font-size="11.5" font-weight="600" class="mono">88%</text>
+    <rect x="24" y="116" width="392" height="8" rx="4" fill="#21262d"/>
+    <rect class="fill2" x="24" y="116" width="340" height="8" rx="4" fill="#3fb950"/>
+    <g clip-path="url(#barClip2)"><rect class="shine" x="24" y="116" width="90" height="8" fill="url(#shimmerGrad)"/></g>
 
-  <!-- Metric 3 -->
-  <text x="24" y="145" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Backend APIs &amp; Databases (MERN / SQL)</text>
-  <text x="416" y="145" text-anchor="end" fill="#a371f7" font-size="11.5" font-weight="600" class="mono">82%</text>
-  <rect x="24" y="154" width="392" height="8" rx="4" fill="#21262d"/>
-  <rect class="fill3" x="24" y="154" width="318" height="8" rx="4" fill="#a371f7"/>
-  <g clip-path="url(#barClip3)"><rect class="shine" x="24" y="154" width="90" height="8" fill="url(#shimmerGrad)"/></g>
+    <text x="24" y="146" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Backend APIs &amp; Databases (MERN / SQL)</text>
+    <text x="416" y="146" text-anchor="end" fill="#a371f7" font-size="11.5" font-weight="600" class="mono">82%</text>
+    <rect x="24" y="156" width="392" height="8" rx="4" fill="#21262d"/>
+    <rect class="fill3" x="24" y="156" width="318" height="8" rx="4" fill="#a371f7"/>
+    <g clip-path="url(#barClip3)"><rect class="shine" x="24" y="156" width="90" height="8" fill="url(#shimmerGrad)"/></g>
 
-  <!-- Metric 4 -->
-  <text x="24" y="185" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Cloud, Docker &amp; DevOps Tooling</text>
-  <text x="416" y="185" text-anchor="end" fill="#f0883e" font-size="11.5" font-weight="600" class="mono">74%</text>
-  <rect x="24" y="194" width="392" height="8" rx="4" fill="#21262d"/>
-  <rect class="fill4" x="24" y="194" width="286" height="8" rx="4" fill="#f0883e"/>
-  <g clip-path="url(#barClip4)"><rect class="shine" x="24" y="194" width="90" height="8" fill="url(#shimmerGrad)"/></g>
+    <text x="24" y="186" fill="#c9d1d9" font-size="12" font-weight="600" class="sans">Cloud, Docker &amp; DevOps Tooling</text>
+    <text x="416" y="186" text-anchor="end" fill="#f0883e" font-size="11.5" font-weight="600" class="mono">74%</text>
+    <rect x="24" y="196" width="392" height="8" rx="4" fill="#21262d"/>
+    <rect class="fill4" x="24" y="196" width="286" height="8" rx="4" fill="#f0883e"/>
+    <g clip-path="url(#barClip4)"><rect class="shine" x="24" y="196" width="90" height="8" fill="url(#shimmerGrad)"/></g>
+  </g>
+  <rect x="1" y="1" width="438" height="224" rx="12" stroke="#30363D" stroke-width="1.2"/>
 
-  <!-- Right Panel: JSON Runtime Config -->
-  <rect x="461" y="1" width="438" height="224" rx="12" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.2"/>
-  <circle class="led" cx="484" cy="24" r="4.5" fill="#3fb950"/>
-  <text x="498" y="28" fill="#c9d1d9" font-size="13" font-weight="700" class="mono">~/samrat/profile.json</text>
-  <text x="876" y="28" text-anchor="end" fill="#8b949e" font-size="11" class="mono">UTF-8</text>
-  <line x1="480" y1="42" x2="878" y2="42" stroke="#21262d" stroke-width="1"/>
+  <!-- Right Panel -->
+  <g clip-path="url(#panelR)">
+    <rect x="461" y="1" width="438" height="224" rx="12" fill="#0D1116"/>
+    <rect x="461" y="1" width="438" height="38" fill="#02040A"/>
+    <line x1="461" y1="39" x2="899" y2="39" stroke="#21262D" stroke-width="1"/>
+    <text x="484" y="24" fill="#c9d1d9" font-size="12.5" font-weight="700" class="mono">~/samrat/profile.json</text>
+    <text x="876" y="24" text-anchor="end" fill="#8b949e" font-size="11" class="mono">UTF-8</text>
 
-  <text x="484" y="68" fill="#8b949e" font-size="12.5" class="mono">{</text>
-  <text x="502" y="90" fill="#79c0ff" font-size="12.5" class="mono">"name": <tspan fill="#a5d6ff">"SAMRAT"</tspan><tspan fill="#8b949e">,</tspan></text>
-  <text x="502" y="112" fill="#79c0ff" font-size="12.5" class="mono">"org": <tspan fill="#a5d6ff">"Soft Coding"</tspan><tspan fill="#8b949e">,</tspan></text>
-  <text x="502" y="134" fill="#79c0ff" font-size="12.5" class="mono">"web": <tspan fill="#3fb950">"softcoding.vercel.app"</tspan><tspan fill="#8b949e">,</tspan></text>
-  <text x="502" y="156" fill="#79c0ff" font-size="12.5" class="mono">"learning": <tspan fill="#ffa657">["Next.js", "AWS", "Rust", "Web3"]</tspan><tspan fill="#8b949e">,</tspan></text>
-  <text x="502" y="178" fill="#79c0ff" font-size="12.5" class="mono">"growth": <tspan fill="#3fb950">"Day by Day ▲"</tspan><tspan fill="#8b949e">,</tspan></text>
-  <text x="502" y="200" fill="#79c0ff" font-size="12.5" class="mono">"openTo": <tspan fill="#d2a8ff">"Full-Stack &amp; Open Source"</tspan></text>
-  <text x="484" y="216" fill="#8b949e" font-size="12.5" class="mono">}</text>
+    <text x="484" y="66" fill="#8b949e" font-size="12.5" class="mono">{</text>
+    <text x="502" y="88" fill="#79c0ff" font-size="12.5" class="mono">"name": <tspan fill="#a5d6ff">"SAMRAT"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="502" y="110" fill="#79c0ff" font-size="12.5" class="mono">"org": <tspan fill="#a5d6ff">"Soft Coding"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="502" y="132" fill="#79c0ff" font-size="12.5" class="mono">"web": <tspan fill="#3fb950">"softcoding.vercel.app"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="502" y="154" fill="#79c0ff" font-size="12.5" class="mono">"learning": <tspan fill="#ffa657">["Next.js", "AWS", "Rust", "Web3"]</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="502" y="176" fill="#79c0ff" font-size="12.5" class="mono">"growth": <tspan fill="#3fb950">"Day by Day ▲"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="502" y="198" fill="#79c0ff" font-size="12.5" class="mono">"openTo": <tspan fill="#d2a8ff">"Full-Stack &amp; Open Source"</tspan></text>
+    <text x="484" y="215" fill="#8b949e" font-size="12.5" class="mono">}</text>
+  </g>
+  <rect x="461" y="1" width="438" height="224" rx="12" stroke="#30363D" stroke-width="1.2"/>
 </svg>
