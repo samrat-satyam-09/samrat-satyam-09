@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215" height="28" viewBox="0 0 215 28" role="img" aria-label="RESPONSIVE WEB DESIGN">
+  <title>RESPONSIVE WEB DESIGN</title>
+  <style>
+    .bg { fill: #0D1116; }
+    .lbl { fill: #ffffff; font-family: Verdana, Geneva, 'DejaVu Sans', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+    .ico-fill { fill: #3FB950; }
+    .ico-stroke { stroke: #3FB950; fill: none; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #F6F8FA; }
+      .lbl { fill: #1F2328; }
+      .ico-fill { fill: #1A7F37; }
+      .ico-stroke { stroke: #1A7F37; fill: none; }
+    }
+  </style>
+  <rect width="215" height="28" class="bg"/>
+  <g transform="translate(10, 7) scale(0.583333)">
+    <path class="ico-fill" d="M3 4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7v2H7v2h8v-2h-3v-2h1v-2H3V6h16v2h2V6a2 2 0 0 0-2-2H3zm13 6a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 16 22h5a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 21 10h-5zm0 2h5v7.5h-5V12z"/>
+  </g>
+  <text x="117.3" y="17.5" text-anchor="middle" class="lbl">RESPONSIVE WEB DESIGN</text>
+</svg>
