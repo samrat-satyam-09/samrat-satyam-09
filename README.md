@@ -1,7 +1,11 @@
-<!-- Terminal / Developer Aesthetic GitHub Profile README for Satyam Kumar (samrat-satyam-09) -->
+<!-- Full Animated Professional Terminal UI — Satyam Kumar (samrat-satyam-09) -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&height=55&lines=%24+whoami+%E2%86%92+Satyam+Kumar;%24+role+%E2%86%92+Full-Stack+Web+Developer;%24+org+%E2%86%92+Building+%40+Soft+Coding;%24+motto+%E2%86%92+Improving+New+Skills+Day+by+Day" alt="Satyam Kumar Terminal Header" />
+  <img src="./assets/hero-terminal.svg" alt="Satyam Kumar — Animated Terminal Hero" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=38&lines=%24+building+modern+full-stack+web+experiences+%40+Soft+Coding;%24+exploring+Next.js%2C+TypeScript%2C+AWS%2C+Rust+%26+DevOps;%24+open+for+collaborations+%26+impactful+open-source+projects" alt="Animated Terminal Typing Banner" />
 </p>
 
 <p align="center">
@@ -12,30 +16,25 @@
   <img src="https://img.shields.io/badge/Location-Patna%2C%20India-161B22?style=for-the-badge&logo=googlemaps&logoColor=3FB950" alt="Location" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="divider" width="100%" />
+</p>
 
-### `$ cat ~/satyam/profile.ts`
+### `$ ./system-telemetry --live`
 
-```ts
-const developer = {
-  name: "Satyam Kumar",
-  handle: "samrat-satyam-09",
-  location: "Patna, Bihar, India",
-  role: "Web Developer",
-  organization: "Soft Coding",
-  website: "https://softcoding.vercel.app/",
-  currentlyLearning: ["Next.js", "TypeScript", "AWS", "DevOps", "Rust", "Web3"],
-  focus: "Building clean web apps & improving new skills day by day",
-};
-```
+<p align="center">
+  <img src="./assets/dev-telemetry.svg" alt="Developer Skill Telemetry & Runtime Config" width="100%" />
+</p>
 
----
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="divider" width="100%" />
+</p>
 
-### `$ ls ~/tech-stack`
+### `$ ls -la ~/tech-stack`
 
 <table>
   <tr>
-    <td align="center" width="160"><b>Languages</b></td>
+    <td align="center" width="150"><b>Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
       <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -81,19 +80,33 @@ const developer = {
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### `$ git log --featured`
 
-| Project                | Stack        | Highlights                                          | Link                                                                  |
-| :--------------------- | :----------- | :-------------------------------------------------- | :-------------------------------------------------------------------- |
-| **AI-Career-Co-Pilot** | `TypeScript` | AI-powered career guidance and productivity web app | [View Repo →](https://github.com/samrat-satyam-09/AI-Career-Co-Pilot) |
-| **Static-Portfolio**   | `JavaScript` | Public portfolio template built under Soft Coding   | [View Repo →](https://github.com/samrat-satyam-09/Static-Portfolio)   |
-| **Blog-Post**          | `JavaScript` | Full-featured blog publishing application           | [View Repo →](https://github.com/samrat-satyam-09/Blog-Post)          |
+<p align="center">
+  <a href="https://github.com/samrat-satyam-09/AI-Career-Co-Pilot" target="_blank">
+    <img src="./assets/project-ai-copilot.svg" alt="AI-Career-Co-Pilot" width="285" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/samrat-satyam-09/Static-Portfolio" target="_blank">
+    <img src="./assets/project-static-portfolio.svg" alt="Static-Portfolio" width="285" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/samrat-satyam-09/Blog-Post" target="_blank">
+    <img src="./assets/project-blog-post.svg" alt="Blog-Post" width="285" />
+  </a>
+</p>
 
-> More projects & live demos available at **[softcoding.vercel.app](https://softcoding.vercel.app/)**
+<p align="center">
+  <sub>Explore more live builds at <a href="https://softcoding.vercel.app/" target="_blank"><b>softcoding.vercel.app</b></a></sub>
+</p>
 
----
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### `$ gh stats --dashboard`
 
@@ -110,7 +123,17 @@ const developer = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samrat-satyam-09&bg_color=0d1117&color=58a6ff&line=3fb950&point=c9d1d9&area=true&hide_border=false&border_color=30363d" alt="Contribution Activity Graph" />
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### `$ connect --socials`
 
@@ -137,5 +160,5 @@ const developer = {
 </p>
 
 <p align="center">
-  <sub><code>echo "Thanks for stopping by! Star a repo if you found something useful ⭐"</code></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=115&section=footer&text=Thanks%20for%20visiting!%20Star%20a%20repo%20if%20you%20like%20my%20work&fontColor=c9d1d9&fontSize=16&fontAlignY=72&animation=fadeIn" alt="Animated Wave Footer" width="100%" />
 </p>
