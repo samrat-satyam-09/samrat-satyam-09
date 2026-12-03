@@ -41,7 +41,7 @@
 ### Tech Stack
 
 <p align="center">
-  <a><img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" /></a>
+  <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/tech-stack.svg?v=2" alt="Tech Stack" width="100%" />
 </p>
 
 <p align="center">
