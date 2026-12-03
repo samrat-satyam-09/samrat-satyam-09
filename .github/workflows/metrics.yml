@@ -2,7 +2,7 @@ name: Generate Live Metrics Overview
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -10,6 +10,7 @@ on:
     paths:
       - ".github/workflows/metrics.yml"
       - ".github/scripts/render_pagespeed.py"
+      - ".github/scripts/render_analytics.py"
       - "README.md"
 
 permissions:
@@ -50,13 +51,19 @@ jobs:
             --quiet
           python3 .github/scripts/render_pagespeed.py /tmp/lighthouse.json assets/pagespeed.svg "https://softcoding.vercel.app/"
 
-      - name: Commit updated PageSpeed SVG
+      - name: Generate GitHub Analytics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python3 .github/scripts/render_analytics.py "${{ github.repository_owner }}" assets
+
+      - name: Commit updated metrics SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/pagespeed.svg
+          git add assets/pagespeed.svg assets/github-stats.svg assets/top-langs.svg assets/activity-graph.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update PageSpeed Insights overview"
+            git commit -m "chore: update PageSpeed and GitHub Analytics SVGs"
             git pull --rebase origin main
             git push origin main
           fi

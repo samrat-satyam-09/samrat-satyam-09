@@ -199,16 +199,8 @@
 ### GitHub Analytics
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=samrat-satyam-09&show_icons=true&bg_color=0d1116&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=samrat-satyam-09&show_icons=true&bg_color=ffffff&title_color=0969da&icon_color=1a7f37&text_color=1f2328&border_color=d0d7de&hide_border=false" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=samrat-satyam-09&show_icons=true&bg_color=0d1116&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="SAMRAT GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samrat-satyam-09&layout=compact&bg_color=0d1116&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&hide_border=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samrat-satyam-09&layout=compact&bg_color=ffffff&title_color=0969da&text_color=1f2328&border_color=d0d7de&hide_border=false" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samrat-satyam-09&layout=compact&bg_color=0d1116&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="Most Used Languages" />
-  </picture>
+  <img height="175" src="./assets/github-stats.svg" alt="SAMRAT GitHub Stats" />
+  <img height="175" src="./assets/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
@@ -220,18 +212,14 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=samrat-satyam-09&bg_color=0d1116&color=58a6ff&line=3fb950&point=c9d1d9&area=true&hide_border=false&border_color=30363d" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=samrat-satyam-09&bg_color=ffffff&color=0969da&line=1a7f37&point=1f2328&area=true&hide_border=false&border_color=d0d7de" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=samrat-satyam-09&bg_color=0d1116&color=58a6ff&line=3fb950&point=c9d1d9&area=true&hide_border=false&border_color=30363d" alt="Contribution Activity Graph" />
-  </picture>
+  <img src="./assets/activity-graph.svg" alt="Contribution Activity Graph" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg?v=orange" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake.svg?v=orange" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg?v=orange" />
   </picture>
 </p>
 
