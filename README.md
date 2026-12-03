@@ -6,62 +6,14 @@
 
 <!-- TODO: Replace the placeholder URLs below (Twitter, Reddit) with your actual profiles -->
 <p align="center">
-  <a href="https://softcoding.vercel.app/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio.svg?v=1" alt="Portfolio" />
-    </picture>
-  </a>
-  <a href="https://github.com/samrat-satyam-09" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-F6F8FA?style=for-the-badge&logo=github&logoColor=1F2328" />
-      <img src="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/samrat-satyam-09-/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin.svg?v=1" alt="LinkedIn" />
-    </picture>
-  </a>
-  <a href="https://twitter.com/your-twitter-username" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter.svg?v=1" alt="Twitter" />
-    </picture>
-  </a>
-  <a href="https://www.reddit.com/user/your-reddit-username" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit.svg?v=1" alt="Reddit" />
-    </picture>
-  </a>
-  <a href="https://www.instagram.com/samrat_satyam_09/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-0D1116?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Instagram-F6F8FA?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-      <img src="https://img.shields.io/badge/Instagram-0D1116?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-    </picture>
-  </a>
-  <a href="https://leetcode.com/u/samrat_satyam_09/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LeetCode-0D1116?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LeetCode-F6F8FA?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
-      <img src="https://img.shields.io/badge/LeetCode-0D1116?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
-    </picture>
-  </a>
-  <a href="mailto:samratsatyamsingh18@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0D1116?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-F6F8FA?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-      <img src="https://img.shields.io/badge/Email-0D1116?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </picture>
-  </a>
+  <a href="https://softcoding.vercel.app/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio-light.svg?v=1" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-portfolio.svg?v=1" alt="Portfolio" /></picture></a>
+  <a href="https://github.com/samrat-satyam-09" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-F6F8FA?style=for-the-badge&logo=github&logoColor=1F2328" /><img src="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></picture></a>
+  <a href="https://www.linkedin.com/in/samrat-satyam-09-/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin-light.svg?v=1" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-linkedin.svg?v=1" alt="LinkedIn" /></picture></a>
+  <a href="https://x.com/samrat_satyam_9" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter-light.svg?v=1" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-twitter.svg?v=1" alt="Twitter" /></picture></a>
+  <a href="https://www.reddit.com/user/New_Supermarket_407/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit-light.svg?v=1" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/badge-reddit.svg?v=1" alt="Reddit" /></picture></a>
+  <a href="https://www.instagram.com/samrat_satyam_09/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-0D1116?style=for-the-badge&logo=instagram&logoColor=E4405F" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Instagram-F6F8FA?style=for-the-badge&logo=instagram&logoColor=E4405F" /><img src="https://img.shields.io/badge/Instagram-0D1116?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></picture></a>
+  <a href="https://leetcode.com/u/samrat_satyam_09/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LeetCode-0D1116?style=for-the-badge&logo=leetcode&logoColor=FFA116" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LeetCode-F6F8FA?style=for-the-badge&logo=leetcode&logoColor=FFA116" /><img src="https://img.shields.io/badge/LeetCode-0D1116?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></picture></a>
+  <a href="mailto:samratsatyamsingh18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0D1116?style=for-the-badge&logo=gmail&logoColor=EA4335" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-F6F8FA?style=for-the-badge&logo=gmail&logoColor=EA4335" /><img src="https://img.shields.io/badge/Email-0D1116?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></picture></a>
 </p>
 
 <p align="center">
@@ -251,29 +203,11 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/samrat-satyam-09/AI-Career-Co-Pilot" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot-light.svg" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" alt="AI-Career-Co-Pilot" width="285" />
-    </picture>
-  </a>
+  <a href="https://github.com/samrat-satyam-09/AI-Career-Co-Pilot" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" alt="AI-Career-Co-Pilot" width="285" /></picture></a>
   &nbsp;
-  <a href="https://github.com/samrat-satyam-09/Static-Portfolio" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio-light.svg" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" alt="Static-Portfolio" width="285" />
-    </picture>
-  </a>
+  <a href="https://github.com/samrat-satyam-09/Static-Portfolio" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" alt="Static-Portfolio" width="285" /></picture></a>
   &nbsp;
-  <a href="https://github.com/samrat-satyam-09/Blog-Post" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post-light.svg" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" alt="Blog-Post" width="285" />
-    </picture>
-  </a>
+  <a href="https://github.com/samrat-satyam-09/Blog-Post" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" alt="Blog-Post" width="285" /></picture></a>
 </p>
 
 <p align="center">
