@@ -60,19 +60,14 @@
         <img src="https://img.shields.io/badge/C%2B%2B-0D1116?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rust-0D1116?style=for-the-badge&logo=rust&logoColor=white" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Rust-F6F8FA?style=for-the-badge&logo=rust&logoColor=1F2328" />
-        <img src="https://img.shields.io/badge/Rust-0D1116?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PHP-0D1116?style=for-the-badge&logo=php&logoColor=777BB4" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PHP-F6F8FA?style=for-the-badge&logo=php&logoColor=777BB4" />
+        <img src="https://img.shields.io/badge/PHP-0D1116?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
       </picture>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML5-0D1116?style=for-the-badge&logo=html5&logoColor=E34F26" />
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HTML5-F6F8FA?style=for-the-badge&logo=html5&logoColor=E34F26" />
         <img src="https://img.shields.io/badge/HTML5-0D1116?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-      </picture>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS3-0D1116?style=for-the-badge&logo=css3&logoColor=1572B6" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS3-F6F8FA?style=for-the-badge&logo=css3&logoColor=1572B6" />
-        <img src="https://img.shields.io/badge/CSS3-0D1116?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
       </picture>
     </td>
   </tr>
@@ -85,14 +80,24 @@
         <img src="https://img.shields.io/badge/React-0D1116?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
       </picture>
       <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redux-0D1116?style=for-the-badge&logo=redux&logoColor=764ABC" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redux-F6F8FA?style=for-the-badge&logo=redux&logoColor=764ABC" />
+        <img src="https://img.shields.io/badge/Redux-0D1116?style=for-the-badge&logo=redux&logoColor=764ABC" alt="Redux" />
+      </picture>
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Next.js-0D1116?style=for-the-badge&logo=nextdotjs&logoColor=white" />
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Next.js-F6F8FA?style=for-the-badge&logo=nextdotjs&logoColor=1F2328" />
         <img src="https://img.shields.io/badge/Next.js-0D1116?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redux-0D1116?style=for-the-badge&logo=redux&logoColor=764ABC" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redux-F6F8FA?style=for-the-badge&logo=redux&logoColor=764ABC" />
-        <img src="https://img.shields.io/badge/Redux-0D1116?style=for-the-badge&logo=redux&logoColor=764ABC" alt="Redux" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Laravel-0D1116?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Laravel-F6F8FA?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
+        <img src="https://img.shields.io/badge/Laravel-0D1116?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS3-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzI5NjVGMSIgZD0iTTQgMmgxNmwtMS41IDE3TDEyIDIxbC02LjUtMkw0IDJ6bTMuMiA0LjVsLjIgMi4yaDYuOGwtLjIgMkg4LjRsLjIgMi4xaDQuOWwtLjMgMi43LTEuMi40LTEuMi0uNC0uMS0xLjNIOC41bC4yIDMgMy4zIDEgMy4zLTEgLjgtOC43LjItM0g3LjJ6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS3-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzE1NzJCNiIgZD0iTTQgMmgxNmwtMS41IDE3TDEyIDIxbC02LjUtMkw0IDJ6bTMuMiA0LjVsLjIgMi4yaDYuOGwtLjIgMkg4LjRsLjIgMi4xaDQuOWwtLjMgMi43LTEuMi40LTEuMi0uNC0uMS0xLjNIOC41bC4yIDMgMy4zIDEgMy4zLTEgLjgtOC43LjItM0g3LjJ6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D" />
+        <img src="https://img.shields.io/badge/CSS3-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzI5NjVGMSIgZD0iTTQgMmgxNmwtMS41IDE3TDEyIDIxbC02LjUtMkw0IDJ6bTMuMiA0LjVsLjIgMi4yaDYuOGwtLjIgMkg4LjRsLjIgMi4xaDQuOWwtLjMgMi43LTEuMi40LTEuMi0uNC0uMS0xLjNIOC41bC4yIDMgMy4zIDEgMy4zLTEgLjgtOC43LjItM0g3LjJ6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D" alt="CSS3" />
       </picture>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tailwind_CSS-0D1116?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
@@ -100,19 +105,24 @@
         <img src="https://img.shields.io/badge/Tailwind_CSS-0D1116?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sass-0D1116?style=for-the-badge&logo=sass&logoColor=CC6699" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sass-F6F8FA?style=for-the-badge&logo=sass&logoColor=CC6699" />
-        <img src="https://img.shields.io/badge/Sass-0D1116?style=for-the-badge&logo=sass&logoColor=CC6699" alt="Sass" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Bootstrap_5-0D1116?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Bootstrap_5-F6F8FA?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
+        <img src="https://img.shields.io/badge/Bootstrap_5-0D1116?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap 5" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Bootstrap-0D1116?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Bootstrap-F6F8FA?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
-        <img src="https://img.shields.io/badge/Bootstrap-0D1116?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RTK_Query-0D1116?style=for-the-badge&logo=redux&logoColor=9F7AEA" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/RTK_Query-F6F8FA?style=for-the-badge&logo=redux&logoColor=764ABC" />
+        <img src="https://img.shields.io/badge/RTK_Query-0D1116?style=for-the-badge&logo=redux&logoColor=9F7AEA" alt="RTK Query" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Axios-0D1116?style=for-the-badge&logo=axios&logoColor=5A29E4" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Axios-F6F8FA?style=for-the-badge&logo=axios&logoColor=5A29E4" />
+        <img src="https://img.shields.io/badge/Axios-0D1116?style=for-the-badge&logo=axios&logoColor=5A29E4" alt="Axios" />
       </picture>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Backend & DB</b></td>
+    <td align="center"><b>Backend &amp; DB</b></td>
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-0D1116?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
@@ -125,9 +135,29 @@
         <img src="https://img.shields.io/badge/Express.js-0D1116?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GraphQL-0D1116?style=for-the-badge&logo=graphql&logoColor=E10098" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GraphQL-F6F8FA?style=for-the-badge&logo=graphql&logoColor=E10098" />
-        <img src="https://img.shields.io/badge/GraphQL-0D1116?style=for-the-badge&logo=graphql&logoColor=E10098" alt="GraphQL" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudinary-0D1116?style=for-the-badge&logo=cloudinary&logoColor=4C75FF" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cloudinary-F6F8FA?style=for-the-badge&logo=cloudinary&logoColor=3448C5" />
+        <img src="https://img.shields.io/badge/Cloudinary-0D1116?style=for-the-badge&logo=cloudinary&logoColor=4C75FF" alt="Cloudinary" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AWS_S3-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTEyIDJMNCA1LjV2MTNMMTIgMjJsOC0zLjV2LTEzTDEyIDJ6bTAgMi4ybDUuNiAyLjRMMTIgOSA2LjQgNi42IDEyIDQuMnpNNiA4LjZsNSAyLjJ2OC42bC01LTIuMlY4LjZ6bTEyIDguNmwtNSAyLjJ2LTguNmw1LTIuMnY4LjZ6Ii8%2BPC9zdmc%2B" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AWS_S3-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Q5NzcwNiIgZD0iTTEyIDJMNCA1LjV2MTNMMTIgMjJsOC0zLjV2LTEzTDEyIDJ6bTAgMi4ybDUuNiAyLjRMMTIgOSA2LjQgNi42IDEyIDQuMnpNNiA4LjZsNSAyLjJ2OC42bC01LTIuMlY4LjZ6bTEyIDguNmwtNSAyLjJ2LTguNmw1LTIuMnY4LjZ6Ii8%2BPC9zdmc%2B" />
+        <img src="https://img.shields.io/badge/AWS_S3-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTEyIDJMNCA1LjV2MTNMMTIgMjJsOC0zLjV2LTEzTDEyIDJ6bTAgMi4ybDUuNiAyLjRMMTIgOSA2LjQgNi42IDEyIDQuMnpNNiA4LjZsNSAyLjJ2OC42bC01LTIuMlY4LjZ6bTEyIDguNmwtNSAyLjJ2LTguNmw1LTIuMnY4LjZ6Ii8%2BPC9zdmc%2B" alt="AWS S3" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OAuth-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTEyIDJhNSA1IDAgMCAwLTUgNXYzSDZhMiAyIDAgMCAwLTIgMnY4YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMnYtOGEyIDIgMCAwIDAtMi0yaC0xVjdhNSA1IDAgMCAwLTUtNXptMyA4SDlWN2EzIDMgMCAwIDEgNiAwdjN6bS0zIDMuNWEyIDIgMCAwIDEgMSAzLjczVjE5aC0ydi0xLjc3QTIgMiAwIDAgMSAxMiAxMy41eiIvPjwvc3ZnPg%3D%3D" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/OAuth-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzFBN0YzNyIgZD0iTTEyIDJhNSA1IDAgMCAwLTUgNXYzSDZhMiAyIDAgMCAwLTIgMnY4YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMnYtOGEyIDIgMCAwIDAtMi0yaC0xVjdhNSA1IDAgMCAwLTUtNXptMyA4SDlWN2EzIDMgMCAwIDEgNiAwdjN6bS0zIDMuNWEyIDIgMCAwIDEgMSAzLjczVjE5aC0ydi0xLjc3QTIgMiAwIDAgMSAxMiAxMy41eiIvPjwvc3ZnPg%3D%3D" />
+        <img src="https://img.shields.io/badge/OAuth-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTEyIDJhNSA1IDAgMCAwLTUgNXYzSDZhMiAyIDAgMCAwLTIgMnY4YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMnYtOGEyIDIgMCAwIDAtMi0yaC0xVjdhNSA1IDAgMCAwLTUtNXptMyA4SDlWN2EzIDMgMCAwIDEgNiAwdjN6bS0zIDMuNWEyIDIgMCAwIDEgMSAzLjczVjE5aC0ydi0xLjc3QTIgMiAwIDAgMSAxMiAxMy41eiIvPjwvc3ZnPg%3D%3D" alt="OAuth" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Google_One_Tap_%26_APIs-0D1116?style=for-the-badge&logo=google&logoColor=4285F4" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Google_One_Tap_%26_APIs-F6F8FA?style=for-the-badge&logo=google&logoColor=4285F4" />
+        <img src="https://img.shields.io/badge/Google_One_Tap_%26_APIs-0D1116?style=for-the-badge&logo=google&logoColor=4285F4" alt="Google One Tap & APIs" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LLM_Integration-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzEwQTM3RiIgZD0iTTEwLjUgMmwxLjggNS4yTDE3LjUgOWwtNS4yIDEuOEwxMC41IDE2bC0xLjgtNS4yTDMuNSA5bDUuMi0xLjhMMTAuNSAyem04IDExbC45IDIuNkwyMiAxNi41bC0yLjYuOS0uOSAyLjYtLjktMi42LTIuNi0uOSAyLjYtLjkuOS0yLjZ6Ii8%2BPC9zdmc%2B" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LLM_Integration-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBEOEE2QiIgZD0iTTEwLjUgMmwxLjggNS4yTDE3LjUgOWwtNS4yIDEuOEwxMC41IDE2bC0xLjgtNS4yTDMuNSA5bDUuMi0xLjhMMTAuNSAyem04IDExbC45IDIuNkwyMiAxNi41bC0yLjYuOS0uOSAyLjYtLjktMi42LTIuNi0uOSAyLjYtLjkuOS0yLjZ6Ii8%2BPC9zdmc%2B" />
+        <img src="https://img.shields.io/badge/LLM_Integration-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzEwQTM3RiIgZD0iTTEwLjUgMmwxLjggNS4yTDE3LjUgOWwtNS4yIDEuOEwxMC41IDE2bC0xLjgtNS4yTDMuNSA5bDUuMi0xLjhMMTAuNSAyem04IDExbC45IDIuNkwyMiAxNi41bC0yLjYuOS0uOSAyLjYtLjktMi42LTIuNi0uOSAyLjYtLjkuOS0yLjZ6Ii8%2BPC9zdmc%2B" alt="LLM Integration" />
       </picture>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MongoDB-0D1116?style=for-the-badge&logo=mongodb&logoColor=47A248" />
@@ -135,9 +165,9 @@
         <img src="https://img.shields.io/badge/MongoDB-0D1116?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-0D1116?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-F6F8FA?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0D1116?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-0D1116?style=for-the-badge&logo=redis&logoColor=FF4438" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redis-F6F8FA?style=for-the-badge&logo=redis&logoColor=DC382D" />
+        <img src="https://img.shields.io/badge/Redis-0D1116?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
       </picture>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MySQL-0D1116?style=for-the-badge&logo=mysql&logoColor=4479A1" />
@@ -145,14 +175,44 @@
         <img src="https://img.shields.io/badge/MySQL-0D1116?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Appwrite-0D1116?style=for-the-badge&logo=appwrite&logoColor=FD366E" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Appwrite-F6F8FA?style=for-the-badge&logo=appwrite&logoColor=FD366E" />
-        <img src="https://img.shields.io/badge/Appwrite-0D1116?style=for-the-badge&logo=appwrite&logoColor=FD366E" alt="Appwrite" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cassandra-0D1116?style=for-the-badge&logo=apachecassandra&logoColor=1287B1" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cassandra-F6F8FA?style=for-the-badge&logo=apachecassandra&logoColor=1287B1" />
+        <img src="https://img.shields.io/badge/Cassandra-0D1116?style=for-the-badge&logo=apachecassandra&logoColor=1287B1" alt="Cassandra" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GraphQL-0D1116?style=for-the-badge&logo=graphql&logoColor=E10098" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GraphQL-F6F8FA?style=for-the-badge&logo=graphql&logoColor=E10098" />
+        <img src="https://img.shields.io/badge/GraphQL-0D1116?style=for-the-badge&logo=graphql&logoColor=E10098" alt="GraphQL" />
       </picture>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>DevOps & Tools</b></td>
+    <td align="center"><b>Domain Skills</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Data_Structures_%26_Algorithms-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI0LjUiIHI9IjIuNSIgZmlsbD0iIzU4QTZGRiIvPjxjaXJjbGUgY3g9IjUuNSIgY3k9IjE4LjUiIHI9IjIuNSIgZmlsbD0iIzU4QTZGRiIvPjxjaXJjbGUgY3g9IjE4LjUiIGN5PSIxOC41IiByPSIyLjUiIGZpbGw9IiM1OEE2RkYiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjExLjUiIHI9IjIuMiIgZmlsbD0iIzU4QTZGRiIvPjxwYXRoIGQ9Ik0xMiA3djIuM00xMC41IDEzbC00IDMuNU0xMy41IDEzbDQgMy41IiBzdHJva2U9IiM1OEE2RkYiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPjwvc3ZnPg%3D%3D" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Data_Structures_%26_Algorithms-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI0LjUiIHI9IjIuNSIgZmlsbD0iIzA5NjlEQSIvPjxjaXJjbGUgY3g9IjUuNSIgY3k9IjE4LjUiIHI9IjIuNSIgZmlsbD0iIzA5NjlEQSIvPjxjaXJjbGUgY3g9IjE4LjUiIGN5PSIxOC41IiByPSIyLjUiIGZpbGw9IiMwOTY5REEiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjExLjUiIHI9IjIuMiIgZmlsbD0iIzA5NjlEQSIvPjxwYXRoIGQ9Ik0xMiA3djIuM00xMC41IDEzbC00IDMuNU0xMy41IDEzbDQgMy41IiBzdHJva2U9IiMwOTY5REEiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPjwvc3ZnPg%3D%3D" />
+        <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI0LjUiIHI9IjIuNSIgZmlsbD0iIzU4QTZGRiIvPjxjaXJjbGUgY3g9IjUuNSIgY3k9IjE4LjUiIHI9IjIuNSIgZmlsbD0iIzU4QTZGRiIvPjxjaXJjbGUgY3g9IjE4LjUiIGN5PSIxOC41IiByPSIyLjUiIGZpbGw9IiM1OEE2RkYiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjExLjUiIHI9IjIuMiIgZmlsbD0iIzU4QTZGRiIvPjxwYXRoIGQ9Ik0xMiA3djIuM00xMC41IDEzbC00IDMuNU0xMy41IDEzbDQgMy41IiBzdHJva2U9IiM1OEE2RkYiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPjwvc3ZnPg%3D%3D" alt="Data Structures and Algorithms" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Problem_Solving-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0YwODgzRSIgZD0iTTEyIDJhNyA3IDAgMCAwLTQgMTIuN1YxN2ExIDEgMCAwIDAgMSAxaDZhMSAxIDAgMCAwIDEtMXYtMi4zQTcgNyAwIDAgMCAxMiAyem0tMiAxOHYxYTIgMiAwIDAgMCA0IDB2LTFoLTR6Ii8%2BPC9zdmc%2B" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Problem_Solving-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0MyNDEwQyIgZD0iTTEyIDJhNyA3IDAgMCAwLTQgMTIuN1YxN2ExIDEgMCAwIDAgMSAxaDZhMSAxIDAgMCAwIDEtMXYtMi4zQTcgNyAwIDAgMCAxMiAyem0tMiAxOHYxYTIgMiAwIDAgMCA0IDB2LTFoLTR6Ii8%2BPC9zdmc%2B" />
+        <img src="https://img.shields.io/badge/Problem_Solving-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0YwODgzRSIgZD0iTTEyIDJhNyA3IDAgMCAwLTQgMTIuN1YxN2ExIDEgMCAwIDAgMSAxaDZhMSAxIDAgMCAwIDEtMXYtMi4zQTcgNyAwIDAgMCAxMiAyem0tMiAxOHYxYTIgMiAwIDAgMCA0IDB2LTFoLTR6Ii8%2BPC9zdmc%2B" alt="Problem Solving" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Responsive_Web_Design-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTMgNGEyIDIgMCAwIDAtMiAydjEwYTIgMiAwIDAgMCAyIDJoN3YySDd2Mmg4di0yaC0zdi0yaDF2LTJIM1Y2aDE2djJoMlY2YTIgMiAwIDAgMC0yLTJIM3ptMTMgNmExLjUgMS41IDAgMCAwLTEuNSAxLjV2OUExLjUgMS41IDAgMCAwIDE2IDIyaDVhMS41IDEuNSAwIDAgMCAxLjUtMS41di05QTEuNSAxLjUgMCAwIDAgMjEgMTBoLTV6bTAgMmg1djcuNWgtNVYxMnoiLz48L3N2Zz4%3D" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Responsive_Web_Design-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzFBN0YzNyIgZD0iTTMgNGEyIDIgMCAwIDAtMiAydjEwYTIgMiAwIDAgMCAyIDJoN3YySDd2Mmg4di0yaC0zdi0yaDF2LTJIM1Y2aDE2djJoMlY2YTIgMiAwIDAgMC0yLTJIM3ptMTMgNmExLjUgMS41IDAgMCAwLTEuNSAxLjV2OUExLjUgMS41IDAgMCAwIDE2IDIyaDVhMS41IDEuNSAwIDAgMCAxLjUtMS41di05QTEuNSAxLjUgMCAwIDAgMjEgMTBoLTV6bTAgMmg1djcuNWgtNVYxMnoiLz48L3N2Zz4%3D" />
+        <img src="https://img.shields.io/badge/Responsive_Web_Design-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTMgNGEyIDIgMCAwIDAtMiAydjEwYTIgMiAwIDAgMCAyIDJoN3YySDd2Mmg4di0yaC0zdi0yaDF2LTJIM1Y2aDE2djJoMlY2YTIgMiAwIDAgMC0yLTJIM3ptMTMgNmExLjUgMS41IDAgMCAwLTEuNSAxLjV2OUExLjUgMS41IDAgMCAwIDE2IDIyaDVhMS41IDEuNSAwIDAgMCAxLjUtMS41di05QTEuNSAxLjUgMCAwIDAgMjEgMTBoLTV6bTAgMmg1djcuNWgtNVYxMnoiLz48L3N2Zz4%3D" alt="Responsive Web Design" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/System_Design-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTM3MUY3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMiAzTDMgNy41IDEyIDEybDktNC41TDEyIDN6TTMgMTIuNUwxMiAxN2w5LTQuNU0zIDE3LjVMMTIgMjJsOS00LjUiLz48L3N2Zz4%3D" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/System_Design-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODI1MERGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMiAzTDMgNy41IDEyIDEybDktNC41TDEyIDN6TTMgMTIuNUwxMiAxN2w5LTQuNU0zIDE3LjVMMTIgMjJsOS00LjUiLz48L3N2Zz4%3D" />
+        <img src="https://img.shields.io/badge/System_Design-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTM3MUY3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMiAzTDMgNy41IDEyIDEybDktNC41TDEyIDN6TTMgMTIuNUwxMiAxN2w5LTQuNU0zIDE3LjVMMTIgMjJsOS00LjUiLz48L3N2Zz4%3D" alt="System Design" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools &amp; DevOps</b></td>
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-0D1116?style=for-the-badge&logo=git&logoColor=F05032" />
@@ -160,19 +220,39 @@
         <img src="https://img.shields.io/badge/Git-0D1116?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
       </picture>
       <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-F6F8FA?style=for-the-badge&logo=github&logoColor=1F2328" />
+        <img src="https://img.shields.io/badge/GitHub-0D1116?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Postman-0D1116?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Postman-F6F8FA?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+        <img src="https://img.shields.io/badge/Postman-0D1116?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Insomnia-0D1116?style=for-the-badge&logo=insomnia&logoColor=7B61FF" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Insomnia-F6F8FA?style=for-the-badge&logo=insomnia&logoColor=4000BF" />
+        <img src="https://img.shields.io/badge/Insomnia-0D1116?style=for-the-badge&logo=insomnia&logoColor=7B61FF" alt="Insomnia" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vercel-0D1116?style=for-the-badge&logo=vercel&logoColor=white" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Vercel-F6F8FA?style=for-the-badge&logo=vercel&logoColor=1F2328" />
+        <img src="https://img.shields.io/badge/Vercel-0D1116?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Render-0D1116?style=for-the-badge&logo=render&logoColor=46E3B7" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Render-F6F8FA?style=for-the-badge&logo=render&logoColor=059669" />
+        <img src="https://img.shields.io/badge/Render-0D1116?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/VideoCipher-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y5NzMxNiIgZD0iTTEyIDJMNCA1djYuMWMwIDUuMSAzLjQgOS44IDggMTAuOSA0LjYtMS4xIDgtNS44IDgtMTAuOVY1bC04LTN6bS0yIDEzLjV2LTdsNiAzLjUtNiAzLjV6Ii8%2BPC9zdmc%2B" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/VideoCipher-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0VBNTgwQyIgZD0iTTEyIDJMNCA1djYuMWMwIDUuMSAzLjQgOS44IDggMTAuOSA0LjYtMS4xIDgtNS44IDgtMTAuOVY1bC04LTN6bS0yIDEzLjV2LTdsNiAzLjUtNiAzLjV6Ii8%2BPC9zdmc%2B" />
+        <img src="https://img.shields.io/badge/VideoCipher-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y5NzMxNiIgZD0iTTEyIDJMNCA1djYuMWMwIDUuMSAzLjQgOS44IDggMTAuOSA0LjYtMS4xIDgtNS44IDgtMTAuOVY1bC04LTN6bS0yIDEzLjV2LTdsNiAzLjUtNiAzLjV6Ii8%2BPC9zdmc%2B" alt="VideoCipher" />
+      </picture>
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-0D1116?style=for-the-badge&logo=docker&logoColor=2496ED" />
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-F6F8FA?style=for-the-badge&logo=docker&logoColor=2496ED" />
         <img src="https://img.shields.io/badge/Docker-0D1116?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-      </picture>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kubernetes-0D1116?style=for-the-badge&logo=kubernetes&logoColor=326CE5" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Kubernetes-F6F8FA?style=for-the-badge&logo=kubernetes&logoColor=326CE5" />
-        <img src="https://img.shields.io/badge/Kubernetes-0D1116?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
-      </picture>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Nginx-0D1116?style=for-the-badge&logo=nginx&logoColor=009639" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Nginx-F6F8FA?style=for-the-badge&logo=nginx&logoColor=009639" />
-        <img src="https://img.shields.io/badge/Nginx-0D1116?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
       </picture>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-0D1116?style=for-the-badge&logo=linux&logoColor=FCC624" />
@@ -180,9 +260,9 @@
         <img src="https://img.shields.io/badge/Linux-0D1116?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
       </picture>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vercel-0D1116?style=for-the-badge&logo=vercel&logoColor=white" />
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Vercel-F6F8FA?style=for-the-badge&logo=vercel&logoColor=1F2328" />
-        <img src="https://img.shields.io/badge/Vercel-0D1116?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/VS_Code-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzIyQTZGMiIgZD0iTTE3LjUgMi4xbC04LjQgNy43TDQuNyA2LjUgMyA3LjZ2OC44bDEuNyAxLjEgNC40LTMuMyA4LjQgNy43TDIxIDIwLjJWMy44TDE3LjUgMi4xek0xNyAxNi45bC01LjItNC45TDE3IDcuMXY5Ljh6Ii8%2BPC9zdmc%2B" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/VS_Code-F6F8FA?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwN0FDQyIgZD0iTTE3LjUgMi4xbC04LjQgNy43TDQuNyA2LjUgMyA3LjZ2OC44bDEuNyAxLjEgNC40LTMuMyA4LjQgNy43TDIxIDIwLjJWMy44TDE3LjUgMi4xek0xNyAxNi45bC01LjItNC45TDE3IDcuMXY5Ljh6Ii8%2BPC9zdmc%2B" />
+        <img src="https://img.shields.io/badge/VS_Code-0D1116?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzIyQTZGMiIgZD0iTTE3LjUgMi4xbC04LjQgNy43TDQuNyA2LjUgMyA3LjZ2OC44bDEuNyAxLjEgNC40LTMuMyA4LjQgNy43TDIxIDIwLjJWMy44TDE3LjUgMi4xek0xNyAxNi45bC01LjItNC45TDE3IDcuMXY5Ljh6Ii8%2BPC9zdmc%2B" alt="VS Code" />
       </picture>
     </td>
   </tr>
