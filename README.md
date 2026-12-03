@@ -305,6 +305,6 @@
   <sub>Explore more live builds at <a href="https://softcoding.vercel.app/" target="_blank"><b>softcoding.vercel.app</b></a></sub>
 </p>
 
-<p align="center">
+<div align="center">
   <img src="./assets/footer-wave.svg" alt="Animated Wave Footer" width="100%" />
-</p>
+</div>
