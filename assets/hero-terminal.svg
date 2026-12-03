@@ -28,9 +28,24 @@
       <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.45"/>
+    <pattern id="blueprintGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1b2333" stroke-width="0.8"/>
     </pattern>
+
+    <pattern id="samratWeave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <rect width="8" height="8" fill="#121824"/>
+      <ellipse cx="2.2" cy="2.2" rx="1.35" ry="2.2" fill="#e6edf3"/>
+      <ellipse cx="6.2" cy="6.2" rx="1.35" ry="2.2" fill="#c9d1d9"/>
+      <circle cx="6.2" cy="2.2" r="0.85" fill="#484f58"/>
+      <circle cx="2.2" cy="6.2" r="0.85" fill="#484f58"/>
+      <animateTransform attributeName="patternTransform" type="translate" values="0,0; 8,8; 0,0" dur="9s" repeatCount="indefinite" additive="sum"/>
+    </pattern>
+
+    <linearGradient id="samratShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
 
     <clipPath id="cardClip">
       <rect x="1" y="1" width="898" height="308" rx="16"/>
@@ -40,6 +55,7 @@
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .slab { font-family: 'American Typewriter', 'Rockwell', 'Courier New', Georgia, serif; }
 
     @keyframes pulseDot {
       0%, 100% { opacity: 1; transform: scale(1); }
@@ -109,7 +125,7 @@
   <!-- Base Card -->
   <g clip-path="url(#cardClip)">
     <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#bgGrad)"/>
-    <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#dotGrid)"/>
+    <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#blueprintGrid)"/>
 
     <!-- Ambient Orbs -->
     <circle class="orb1" cx="730" cy="135" r="155" fill="url(#orbBlue)"/>
@@ -126,7 +142,7 @@
 
     <!-- Titlebar Text -->
     <text x="450" y="24" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">
-      satyam@soft-coding — zsh — ~/github/samrat-satyam-09
+      samrat@soft-coding — zsh — ~/github/samrat-satyam-09
     </text>
 
     <!-- Live Online Badge -->
@@ -136,37 +152,37 @@
 
     <!-- Left Terminal Body -->
     <g class="line1">
-      <text x="32" y="82" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
-      <text x="50" y="82" fill="#8b949e" font-size="14" class="mono">whoami</text>
-      <text x="32" y="114" fill="#f0f6fc" font-size="28" font-weight="700" class="sans">Satyam Kumar</text>
-      <rect x="234" y="93" width="142" height="24" rx="6" fill="#1f6feb" fill-opacity="0.16" stroke="#58a6ff" stroke-opacity="0.45"/>
-      <text x="305" y="109" text-anchor="middle" fill="#58a6ff" font-size="12" font-weight="600" class="mono">@samrat-satyam-09</text>
+      <text x="32" y="74" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
+      <text x="50" y="74" fill="#8b949e" font-size="14" class="mono">whoami</text>
+      <text x="32" y="124" fill="url(#samratWeave)" stroke="#e6edf3" stroke-width="1.35" stroke-linejoin="round" font-size="46" font-weight="900" letter-spacing="4" class="slab">SAMRAT</text>
+      <rect x="294" y="96" width="146" height="24" rx="6" fill="#1f6feb" fill-opacity="0.16" stroke="#58a6ff" stroke-opacity="0.45"/>
+      <text x="367" y="112" text-anchor="middle" fill="#58a6ff" font-size="12" font-weight="600" class="mono">@samrat-satyam-09</text>
     </g>
 
     <g class="line2">
-      <text x="32" y="150" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
-      <text x="50" y="150" fill="#8b949e" font-size="14" class="mono">cat role.txt</text>
-      <text x="32" y="174" fill="#c9d1d9" font-size="15" font-weight="500" class="sans">
+      <text x="32" y="158" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
+      <text x="50" y="158" fill="#8b949e" font-size="14" class="mono">cat role.txt</text>
+      <text x="32" y="182" fill="#c9d1d9" font-size="15" font-weight="500" class="sans">
         Full-Stack Web Developer  ·  Builder @ <tspan fill="#58a6ff" font-weight="600">Soft Coding</tspan>
       </text>
     </g>
 
     <g class="line3">
-      <text x="32" y="210" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
-      <text x="50" y="210" fill="#8b949e" font-size="14" class="mono">echo $LOCATION</text>
-      <text x="180" y="210" fill="#a5d6ff" font-size="14" class="mono">Patna, Bihar, India (UTC+05:30)</text>
+      <text x="32" y="216" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
+      <text x="50" y="216" fill="#8b949e" font-size="14" class="mono">echo $LOCATION</text>
+      <text x="180" y="216" fill="#a5d6ff" font-size="14" class="mono">Patna, Bihar, India (UTC+05:30)</text>
     </g>
 
     <g class="line4">
-      <text x="32" y="244" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
-      <text x="50" y="244" fill="#8b949e" font-size="14" class="mono">echo $MOTTO</text>
-      <text x="154" y="244" fill="#3fb950" font-size="14" class="mono">"Improving new skills day by day"</text>
+      <text x="32" y="248" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
+      <text x="50" y="248" fill="#8b949e" font-size="14" class="mono">echo $MOTTO</text>
+      <text x="154" y="248" fill="#3fb950" font-size="14" class="mono">"Improving new skills day by day"</text>
     </g>
 
     <!-- Blinking Prompt -->
-    <text x="32" y="280" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
-    <text x="50" y="280" fill="#8b949e" font-size="14" class="mono">ready to build</text>
-    <rect class="cursor" x="172" y="267" width="9" height="16" rx="1.5" fill="#58a6ff"/>
+    <text x="32" y="282" fill="#3fb950" font-size="14" font-weight="700" class="mono">❯</text>
+    <text x="50" y="282" fill="#8b949e" font-size="14" class="mono">ready to build</text>
+    <rect class="cursor" x="172" y="269" width="9" height="16" rx="1.5" fill="#58a6ff"/>
 
     <!-- Vertical HUD Separator -->
     <line x1="595" y1="60" x2="595" y2="286" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>

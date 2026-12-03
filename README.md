@@ -1,11 +1,11 @@
-<!-- Full Animated Professional Terminal UI — Satyam Kumar (samrat-satyam-09) -->
+<!-- Full Animated Professional Terminal UI — SAMRAT (samrat-satyam-09) -->
 
 <p align="center">
-  <img src="./assets/hero-terminal.svg" alt="Satyam Kumar — Animated Terminal Hero" width="100%" />
+  <img src="./assets/hero-terminal.svg" alt="SAMRAT — Animated Terminal Hero" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=38&lines=%24+building+modern+full-stack+web+experiences+%40+Soft+Coding;%24+exploring+Next.js%2C+TypeScript%2C+AWS%2C+Rust+%26+DevOps;%24+open+for+collaborations+%26+impactful+open-source+projects" alt="Animated Terminal Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=38&lines=%24+whoami+%E2%86%92+SAMRAT+%7C+Full-Stack+Web+Developer;%24+building+modern+web+experiences+%40+Soft+Coding;%24+exploring+Next.js%2C+TypeScript%2C+AWS%2C+Rust+%26+DevOps" alt="Animated Terminal Typing Banner" />
 </p>
 
 <p align="center">
@@ -111,7 +111,7 @@
 ### `$ gh stats --dashboard`
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=samrat-satyam-09&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="Satyam Kumar GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=samrat-satyam-09&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="SAMRAT GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samrat-satyam-09&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="Most Used Languages" />
 </p>
 
