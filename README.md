@@ -38,24 +38,6 @@
   </picture>
 </p>
 
-### Skills & Overview
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry-light.svg" />
-    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg" alt="Developer Skill Telemetry & Runtime Config" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider-light.svg" />
-    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" alt="divider" width="100%" />
-  </picture>
-</p>
-
 ### Tech Stack
 
 <table>
@@ -214,28 +196,6 @@
   </picture>
 </p>
 
-### Featured Projects
-
-<p align="center">
-  <a href="https://github.com/samrat-satyam-09/AI-Career-Co-Pilot" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" alt="AI-Career-Co-Pilot" width="285" /></picture></a>
-  &nbsp;
-  <a href="https://github.com/samrat-satyam-09/Static-Portfolio" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" alt="Static-Portfolio" width="285" /></picture></a>
-  &nbsp;
-  <a href="https://github.com/samrat-satyam-09/Blog-Post" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" alt="Blog-Post" width="285" /></picture></a>
-</p>
-
-<p align="center">
-  <sub>Explore more live builds at <a href="https://softcoding.vercel.app/" target="_blank"><b>softcoding.vercel.app</b></a></sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider-light.svg" />
-    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" alt="divider" width="100%" />
-  </picture>
-</p>
-
 ### GitHub Analytics
 
 <p align="center">
@@ -273,6 +233,46 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/output/github-contribution-grid-snake-dark.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" alt="divider" width="100%" />
+  </picture>
+</p>
+
+### Skills & Overview
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry-light.svg" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg" alt="Developer Skill Telemetry & Runtime Config" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/cyber-divider.svg" alt="divider" width="100%" />
+  </picture>
+</p>
+
+### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/samrat-satyam-09/AI-Career-Co-Pilot" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-ai-copilot.svg" alt="AI-Career-Co-Pilot" width="285" /></picture></a>
+  &nbsp;
+  <a href="https://github.com/samrat-satyam-09/Static-Portfolio" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-static-portfolio.svg" alt="Static-Portfolio" width="285" /></picture></a>
+  &nbsp;
+  <a href="https://github.com/samrat-satyam-09/Blog-Post" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post-light.svg" /><img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/project-blog-post.svg" alt="Blog-Post" width="285" /></picture></a>
+</p>
+
+<p align="center">
+  <sub>Explore more live builds at <a href="https://softcoding.vercel.app/" target="_blank"><b>softcoding.vercel.app</b></a></sub>
 </p>
 
 <p align="center">
