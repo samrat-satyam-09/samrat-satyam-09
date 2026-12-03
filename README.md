@@ -275,9 +275,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry-light.svg?v=2" />
-    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg?v=2" alt="Developer Skill Telemetry & Runtime Config" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry-light.svg?v=3" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/dev-telemetry.svg?v=3" alt="Developer Skill Telemetry & Runtime Config" width="100%" />
   </picture>
 </p>
 
