@@ -36,7 +36,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: refs/heads/main
 
       - name: Run Lighthouse audit on softcoding.vercel.app
         run: |
@@ -54,5 +54,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add assets/pagespeed.svg
-          git diff --staged --quiet || (git commit -m "chore: update PageSpeed Insights overview" && git push)
+          git diff --staged --quiet || (git commit -m "chore: update PageSpeed Insights overview" && git push origin main)
