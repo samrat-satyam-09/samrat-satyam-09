@@ -26,7 +26,7 @@
     </pattern>
 
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="898" height="308" rx="16"/>
+      <path d="M 1 1 L 899 1 L 899 303 A 6 6 0 0 1 893 309 L 7 309 A 6 6 0 0 1 1 303 Z"/>
     </clipPath>
   </defs>
 
@@ -71,7 +71,7 @@
 
   <!-- Base Card (Solid Clean Background, No Pattern/Shadow) -->
   <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="898" height="308" rx="16" fill="#FFFFFF"/>
+    <path d="M 1 1 L 899 1 L 899 303 A 6 6 0 0 1 893 309 L 7 309 A 6 6 0 0 1 1 303 Z" fill="#FFFFFF"/>
 
     <!-- Top Terminal Header -->
     <rect x="1" y="1" width="898" height="38" fill="#F6F8FA"/>
@@ -101,7 +101,7 @@
       <text x="32" y="158" fill="#1a7f37" font-size="14" font-weight="700" class="mono">❯</text>
       <text x="50" y="158" fill="#57606a" font-size="14" class="mono">cat role.txt</text>
       <text x="32" y="182" fill="#1f2328" font-size="15" font-weight="500" class="sans">
-        Full-Stack Web Developer  ·  Builder @ <tspan fill="#0969da" font-weight="600">Soft Coding</tspan>
+        Full-Stack Web Developer  ·  Builder @ <a href="https://softcoding.vercel.app/" target="_blank" style="text-decoration:none"><tspan fill="#d95f02" font-weight="600" style="text-decoration:none">Soft Coding</tspan></a>
       </text>
     </g>
 
@@ -174,6 +174,6 @@
     </g>
   </g>
 
-  <!-- Outer Border -->
-  <rect x="1" y="1" width="898" height="308" rx="16" stroke="#d0d7de" stroke-width="1.2"/>
+  <!-- Outer Border (Square Top, 6px Rounded Bottom) -->
+  <path d="M 1 1 L 899 1 L 899 303 A 6 6 0 0 1 893 309 L 7 309 A 6 6 0 0 1 1 303 Z" stroke="#d0d7de" stroke-width="1.2"/>
 </svg>
