@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/metrics-overview.svg" alt="PageSpeed Insights & Isometric Contributions Calendar" />
+  <img src="./assets/metrics-overview.svg" alt="PageSpeed Insights & Isometric Contributions Calendar" />
 </p>
 
 <p align="center">
