@@ -1,10 +1,13 @@
-"""Fetch real-time GitHub GraphQL metrics and render theme-adaptive SVGs."""
+"""Fetch real-time GitHub metrics (GraphQL + REST/HTML fallback) and render theme-adaptive SVGs."""
 
 import html
 import json
 import math
 import os
+import re
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -62,8 +65,52 @@ query($login: String!, $after: String) {
 }
 """
 
+LANG_COLORS = {
+    "TypeScript": "#3178c6",
+    "JavaScript": "#f1e05a",
+    "Python": "#3572A5",
+    "HTML": "#e34c26",
+    "CSS": "#563d7c",
+    "SCSS": "#c6538c",
+    "Java": "#b07219",
+    "C++": "#f34b7d",
+    "C": "#555555",
+    "C#": "#178600",
+    "Go": "#00ADD8",
+    "Rust": "#dea584",
+    "Shell": "#89e051",
+    "Dockerfile": "#384d54",
+    "PHP": "#4F5D95",
+    "Ruby": "#701516",
+    "Swift": "#F05138",
+    "Kotlin": "#A97BFF",
+    "Dart": "#00B4AB",
+    "Vue": "#41b883",
+    "Svelte": "#ff3e00",
+    "Astro": "#ff5a03",
+    "MDX": "#fcb32c",
+    "Jupyter Notebook": "#DA5B0B",
+}
+
+
+def _http_get_json(url):
+    headers = {"User-Agent": "github-profile-metrics", "Accept": "application/vnd.github+json"}
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _http_get_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "github-profile-metrics"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
 
 def _post_graphql(variables):
+    if not TOKEN:
+        return None
     payload = json.dumps({"query": GRAPHQL_QUERY, "variables": variables}).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -76,28 +123,148 @@ def _post_graphql(variables):
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    if "errors" in data:
-        raise RuntimeError(f"GraphQL errors: {data['errors']}")
-    return data["data"]["user"]
+    if data.get("errors"):
+        print("GraphQL notice:", data["errors"], file=sys.stderr)
+    return (data.get("data") or {}).get("user")
+
+
+def parse_contributions_html(html_text):
+    """Parse GitHub's public /users/<login>/contributions HTML fragment."""
+    days_by_id = {}
+    for tag in re.finditer(r"<td\b[^>]*data-date=\"(\d{4}-\d{2}-\d{2})\"[^>]*>", html_text):
+        snippet = tag.group(0)
+        dt = tag.group(1)
+        id_m = re.search(r'\bid="([^"]+)"', snippet)
+        cnt_m = re.search(r'\bdata-count="(\d+)"', snippet)
+        if cnt_m:
+            days_by_id[dt] = (dt, int(cnt_m.group(1)))
+        elif id_m:
+            days_by_id[id_m.group(1)] = (dt, 0)
+
+    for tip in re.finditer(r'<tool-tip\b[^>]*for="([^"]+)"[^>]*>(.*?)</tool-tip>', html_text, re.DOTALL):
+        tid = tip.group(1)
+        if tid in days_by_id:
+            txt = re.sub(r"\s+", " ", tip.group(2)).strip()
+            num_m = re.search(r"^(\d+)\s+contribution", txt)
+            cnt = int(num_m.group(1)) if num_m else 0
+            days_by_id[tid] = (days_by_id[tid][0], cnt)
+
+    days = [{"date": dt, "contributionCount": cnt} for dt, cnt in sorted(days_by_id.values())]
+    tot_m = re.search(r"([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year", html_text, re.IGNORECASE)
+    total = int(tot_m.group(1).replace(",", "")) if tot_m else sum(d["contributionCount"] for d in days)
+    return {
+        "totalContributions": total,
+        "weeks": [{"contributionDays": days}] if days else [],
+    }
+
+
+def _fetch_rest_repos(username):
+    repos = []
+    page = 1
+    while True:
+        batch = _http_get_json(f"https://api.github.com/users/{urllib.parse.quote(username)}/repos?per_page=100&type=owner&page={page}")
+        if not batch:
+            break
+        for repo in batch:
+            if repo.get("fork"):
+                continue
+            langs_edges = []
+            try:
+                lang_map = _http_get_json(repo["languages_url"])
+                for lname, sz in sorted(lang_map.items(), key=lambda kv: kv[1], reverse=True)[:10]:
+                    langs_edges.append({"size": sz, "node": {"name": lname, "color": LANG_COLORS.get(lname, "#8b949e")}})
+            except Exception as exc:
+                print(f"Language fetch skipped for {repo.get('name')}: {exc}", file=sys.stderr)
+            repos.append(
+                {
+                    "isPrivate": bool(repo.get("private", False)),
+                    "stargazerCount": int(repo.get("stargazers_count", 0)),
+                    "languages": {"edges": langs_edges},
+                }
+            )
+        if len(batch) < 100:
+            break
+        page += 1
+    return repos
 
 
 def fetch_data():
     if TEST_JSON:
         with open(TEST_JSON, "r", encoding="utf-8") as f:
             return json.load(f)
-    if not TOKEN:
-        raise RuntimeError("GITHUB_TOKEN is required for live GitHub GraphQL queries.")
 
-    user = _post_graphql({"login": USERNAME, "after": None})
-    all_nodes = list(user["repositories"].get("nodes", []))
-    page_info = user["repositories"].get("pageInfo", {})
-    while page_info.get("hasNextPage"):
-        next_user = _post_graphql({"login": USERNAME, "after": page_info.get("endCursor")})
-        repo_page = next_user["repositories"]
-        all_nodes.extend(repo_page.get("nodes", []))
-        page_info = repo_page.get("pageInfo", {})
+    user = {}
+    try:
+        gql_user = _post_graphql({"login": USERNAME, "after": None})
+        if gql_user:
+            user = gql_user
+            repos_obj = user.get("repositories") or {}
+            all_nodes = list(repos_obj.get("nodes") or [])
+            page_info = repos_obj.get("pageInfo") or {}
+            while page_info.get("hasNextPage"):
+                next_user = _post_graphql({"login": USERNAME, "after": page_info.get("endCursor")})
+                if not next_user or not next_user.get("repositories"):
+                    break
+                repo_page = next_user["repositories"]
+                all_nodes.extend(repo_page.get("nodes") or [])
+                page_info = repo_page.get("pageInfo") or {}
+            if "repositories" not in user or user["repositories"] is None:
+                user["repositories"] = {}
+            user["repositories"]["nodes"] = all_nodes
+    except Exception as exc:
+        print("GraphQL fallback triggered:", exc, file=sys.stderr)
 
-    user["repositories"]["nodes"] = all_nodes
+    # Supplement missing or token-restricted fields using public REST + contributions endpoints
+    rest_profile = None
+    try:
+        rest_profile = _http_get_json(f"https://api.github.com/users/{urllib.parse.quote(USERNAME)}")
+    except Exception as exc:
+        print("REST profile warning:", exc, file=sys.stderr)
+
+    if not (user.get("followers") or {}).get("totalCount") and rest_profile:
+        user["followers"] = {"totalCount": int(rest_profile.get("followers", 0))}
+
+    repos_nodes = (user.get("repositories") or {}).get("nodes") or []
+    expected_public = int(rest_profile.get("public_repos", 0)) if rest_profile else 0
+    if not repos_nodes or (expected_public > 0 and len(repos_nodes) < expected_public):
+        try:
+            rest_nodes = _fetch_rest_repos(USERNAME)
+            if len(rest_nodes) >= len(repos_nodes):
+                user["repositories"] = {"totalCount": len(rest_nodes), "nodes": rest_nodes}
+        except Exception as exc:
+            print("REST repos warning:", exc, file=sys.stderr)
+
+    if (user.get("pullRequests") or {}).get("totalCount") is None:
+        try:
+            pr_res = _http_get_json(f"https://api.github.com/search/issues?q={urllib.parse.quote(f'author:{USERNAME} type:pr')}&per_page=1")
+            user["pullRequests"] = {"totalCount": int(pr_res.get("total_count", 0))}
+        except Exception as exc:
+            print("REST PR search warning:", exc, file=sys.stderr)
+            user.setdefault("pullRequests", {"totalCount": 0})
+
+    if (user.get("issues") or {}).get("totalCount") is None:
+        try:
+            iss_res = _http_get_json(f"https://api.github.com/search/issues?q={urllib.parse.quote(f'author:{USERNAME} type:issue')}&per_page=1")
+            user["issues"] = {"totalCount": int(iss_res.get("total_count", 0))}
+        except Exception as exc:
+            print("REST issue search warning:", exc, file=sys.stderr)
+            user.setdefault("issues", {"totalCount": 0})
+
+    cc = user.get("contributionsCollection") or {}
+    cal = cc.get("contributionCalendar") or {}
+    if not cal.get("weeks"):
+        try:
+            contrib_html = _http_get_text(f"https://github.com/users/{urllib.parse.quote(USERNAME)}/contributions")
+            cal = parse_contributions_html(contrib_html)
+            cc["contributionCalendar"] = cal
+            if cc.get("totalCommitContributions") is None:
+                cc["totalCommitContributions"] = cal.get("totalContributions", 0)
+                cc["restrictedContributionsCount"] = 0
+        except Exception as exc:
+            print("Contributions HTML warning:", exc, file=sys.stderr)
+    user["contributionsCollection"] = cc
+    user.setdefault("repositoriesContributedTo", {"totalCount": 0})
+    user.setdefault("repositories", {"totalCount": 0, "nodes": []})
     return user
 
 
@@ -176,18 +343,18 @@ def _compute_rank(commits, prs, issues, reviews, stars, followers):
 
 
 def render_stats_svg(user):
-    cc = user["contributionsCollection"]
-    repos = user["repositories"]
-    nodes = repos.get("nodes", [])
+    cc = user.get("contributionsCollection") or {}
+    repos = user.get("repositories") or {}
+    nodes = repos.get("nodes") or []
 
     stars = sum(n.get("stargazerCount", 0) for n in nodes)
-    commits = cc.get("totalCommitContributions", 0) + cc.get("restrictedContributionsCount", 0)
-    prs = user.get("pullRequests", {}).get("totalCount", 0)
-    issues = user.get("issues", {}).get("totalCount", 0)
-    reviews = cc.get("totalPullRequestReviewContributions", 0)
-    contributed_to = user.get("repositoriesContributedTo", {}).get("totalCount", 0)
-    followers = user.get("followers", {}).get("totalCount", 0)
-    total_contribs = cc.get("contributionCalendar", {}).get("totalContributions", commits)
+    commits = (cc.get("totalCommitContributions") or 0) + (cc.get("restrictedContributionsCount") or 0)
+    prs = (user.get("pullRequests") or {}).get("totalCount") or 0
+    issues = (user.get("issues") or {}).get("totalCount") or 0
+    reviews = cc.get("totalPullRequestReviewContributions") or 0
+    contributed_to = (user.get("repositoriesContributedTo") or {}).get("totalCount") or 0
+    followers = (user.get("followers") or {}).get("totalCount") or 0
+    total_contribs = (cc.get("contributionCalendar") or {}).get("totalContributions", commits)
 
     if any("isPrivate" in n for n in nodes):
         public_repos = sum(1 for n in nodes if not n.get("isPrivate", False))
@@ -236,14 +403,14 @@ def render_stats_svg(user):
 
 
 def render_langs_svg(user):
-    nodes = user["repositories"].get("nodes", [])
+    nodes = (user.get("repositories") or {}).get("nodes") or []
     totals = {}
     colors = {}
     for node in nodes:
-        for edge in node.get("languages", {}).get("edges", []):
+        for edge in (node.get("languages") or {}).get("edges") or []:
             name = edge["node"]["name"]
             totals[name] = totals.get(name, 0) + edge["size"]
-            colors[name] = edge["node"].get("color") or "#8b949e"
+            colors[name] = edge["node"].get("color") or LANG_COLORS.get(name, "#8b949e")
 
     sorted_langs = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)[:8]
     repo_count = len(nodes)
@@ -296,8 +463,12 @@ def render_langs_svg(user):
 
 
 def render_activity_svg(user):
-    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
-    days = [d for w in weeks for d in w["contributionDays"]][-31:]
+    weeks = ((user.get("contributionsCollection") or {}).get("contributionCalendar") or {}).get("weeks") or []
+    days = [d for w in weeks for d in (w.get("contributionDays") or [])][-31:]
+    if not days:
+        today = datetime.now(timezone.utc).date()
+        days = [{"date": (today - timedelta(days=30 - i)).isoformat(), "contributionCount": 0} for i in range(31)]
+
     counts = [d["contributionCount"] for d in days]
     total_31d = sum(counts)
     active_days = sum(1 for c in counts if c > 0)
