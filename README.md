@@ -1,13 +1,11 @@
 <!-- Full Animated Professional Terminal UI (Dark & Light Mode Compatible) — SAMRAT (samrat-satyam-09) -->
 
 <p align="center">
-  <a href="https://softcoding.vercel.app/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal.svg?v=5" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal-light.svg?v=5" />
-      <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal.svg?v=5" alt="SAMRAT — Animated Terminal Hero (Soft Coding)" width="100%" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal.svg?v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal-light.svg?v=6" />
+    <img src="https://raw.githubusercontent.com/samrat-satyam-09/samrat-satyam-09/main/assets/hero-terminal.svg?v=6" alt="SAMRAT — Animated Terminal Hero (Soft Coding)" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
