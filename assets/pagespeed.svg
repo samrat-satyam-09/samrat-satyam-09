@@ -22,8 +22,8 @@
   <!-- 4 Category Gauges -->
   <g>
     <circle cx="60" cy="92" r="24" fill="none" stroke="#8b949e" stroke-opacity="0.22" stroke-width="4"/>
-    <circle cx="60" cy="92" r="24" fill="none" stroke="#f85149" stroke-width="4" stroke-linecap="round" stroke-dasharray="61.83 150.80" transform="rotate(-90 60 92)"/>
-    <text x="60" y="97" text-anchor="middle" fill="#f85149" font-size="14.5" font-weight="600" class="sans">41</text>
+    <circle cx="60" cy="92" r="24" fill="none" stroke="#f85149" stroke-width="4" stroke-linecap="round" stroke-dasharray="51.27 150.80" transform="rotate(-90 60 92)"/>
+    <text x="60" y="97" text-anchor="middle" fill="#f85149" font-size="14.5" font-weight="600" class="sans">34</text>
     <text x="60" y="138" text-anchor="middle" fill="#8b949e" font-size="12.5" font-weight="500" class="sans">Performance</text>
   </g>
   <g>

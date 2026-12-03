@@ -42,14 +42,14 @@
   <g clip-path="url(#langBarClip)">
     <rect x="24.00" y="48" width="186.98" height="8" fill="#f1e05a"/>
     <rect x="210.98" y="48" width="103.58" height="8" fill="#3178c6"/>
-    <rect x="314.56" y="48" width="41.28" height="8" fill="#663399"/>
+    <rect x="314.56" y="48" width="41.28" height="8" fill="#563d7c"/>
     <rect x="355.84" y="48" width="1.50" height="8" fill="#e34c26"/>
   </g>
   <circle cx="29" cy="76" r="4.5" fill="#f1e05a"/>
   <text x="39" y="80" font-size="12" font-weight="500" class="sans text">JavaScript <tspan class="muted">56.3%</tspan></text>
   <circle cx="201" cy="76" r="4.5" fill="#3178c6"/>
   <text x="211" y="80" font-size="12" font-weight="500" class="sans text">TypeScript <tspan class="muted">31.2%</tspan></text>
-  <circle cx="29" cy="98" r="4.5" fill="#663399"/>
+  <circle cx="29" cy="98" r="4.5" fill="#563d7c"/>
   <text x="39" y="102" font-size="12" font-weight="500" class="sans text">CSS <tspan class="muted">12.4%</tspan></text>
   <circle cx="201" cy="98" r="4.5" fill="#e34c26"/>
   <text x="211" y="102" font-size="12" font-weight="500" class="sans text">HTML <tspan class="muted">0.0%</tspan></text>
