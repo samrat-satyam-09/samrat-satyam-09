@@ -101,7 +101,7 @@
       <text x="32" y="158" fill="#1a7f37" font-size="14" font-weight="700" class="mono">❯</text>
       <text x="50" y="158" fill="#57606a" font-size="14" class="mono">cat role.txt</text>
       <text x="32" y="182" fill="#1f2328" font-size="15" font-weight="500" class="sans">
-        Full-Stack Web Developer  ·  Builder @ <a href="https://softcoding.vercel.app/" target="_blank" style="text-decoration:none"><tspan fill="#d95f02" font-weight="600" style="text-decoration:none">Soft Coding</tspan></a>
+        Full-Stack Web Developer  ·  Builder @ <tspan fill="#d95f02" font-weight="600">Soft Coding</tspan>
       </text>
     </g>
 
