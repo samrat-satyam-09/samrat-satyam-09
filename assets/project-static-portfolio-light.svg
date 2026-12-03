@@ -1,39 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="285" height="168" viewBox="0 0 285 168" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" fill="none">
   <defs>
-    <linearGradient id="accentSweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#1a7f37" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0969da" stop-opacity="0.2"/>
-    </linearGradient>
-    <clipPath id="cClip"><rect x="1" y="1" width="283" height="166" rx="12"/></clipPath>
+    <clipPath id="cardClip"><rect x="1" y="1" width="898" height="102" rx="6"/></clipPath>
   </defs>
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    @keyframes scanTop { 0% { transform: translateX(-140px); } 100% { transform: translateX(285px); } }
-    @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-    .top-beam { animation: scanTop 3.4s ease-in-out infinite 0.5s; }
-    .lang-dot { animation: dotPulse 1.8s ease-in-out infinite 0.5s; }
-  </style>
-  <g clip-path="url(#cClip)">
-    <rect x="1" y="1" width="283" height="166" rx="12" fill="#FFFFFF"/>
-    <rect x="0" y="0" width="285" height="3" fill="#eaeef2"/>
-    <rect class="top-beam" x="0" y="0" width="140" height="3" fill="url(#accentSweep)"/>
+    .card-bg { fill: #FFFFFF; }
+    .card-border { stroke: #d0d7de; }
+    .title { fill: #1f2328; }
+    .sub { fill: #57606a; }
+    .desc { fill: #424a53; }
+    .accent { fill: #1A7F37; }
+    .accent-txt { fill: #1A7F37; }
+    .lang-dot { fill: #D4A72C; }
+    .btn-bg { fill: #F6F8FA; stroke: #d0d7de; }
+    .btn-txt { fill: #1f2328; }
+    .ico { fill: #1A7F37; }
+</style>
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="102" rx="6" class="card-bg"/>
+    <rect x="1" y="1" width="3.5" height="102" class="accent"/>
 
-    <rect x="18" y="18" width="28" height="28" rx="7" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.4"/>
-    <text x="32" y="36" text-anchor="middle" fill="#1a7f37" font-size="13" font-weight="700" class="mono">SC</text>
-    <text x="56" y="31" fill="#1f2328" font-size="14.5" font-weight="700" class="sans">Static-Portfolio</text>
-    <text x="56" y="45" fill="#57606a" font-size="10.5" class="mono">Public Template · ★ 1</text>
+    <g transform="translate(28, 25) scale(1.15)">
+      <path class="ico" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
+    </g>
+    <text x="56" y="40" font-size="16" font-weight="700" class="sans title">Static-Portfolio</text>
+    <text x="56" y="64" font-size="13" class="sans desc">Minimal responsive developer portfolio template built for speed.</text>
+    <text x="56" y="83" font-size="11" class="mono sub">samrat-satyam-09/Static-Portfolio</text>
 
-    <text x="18" y="76" fill="#424a53" font-size="12" class="sans">Clean responsive portfolio template</text>
-    <text x="18" y="94" fill="#424a53" font-size="12" class="sans">developed by Soft Coding.</text>
+    <circle cx="662" cy="52" r="4.5" class="lang-dot"/>
+    <text x="674" y="56" font-size="12.5" font-weight="600" class="mono title">JavaScript</text>
 
-    <line x1="18" y1="118" x2="267" y2="118" stroke="#eaeef2" stroke-width="1"/>
-    <circle class="lang-dot" cx="24" cy="141" r="4.5" fill="#bf8700"/>
-    <text x="35" y="145" fill="#424a53" font-size="11.5" font-weight="600" class="mono">JavaScript</text>
-
-    <rect x="171" y="129" width="96" height="23" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.4"/>
-    <text x="219" y="144" text-anchor="middle" fill="#1a7f37" font-size="11" font-weight="600" class="mono">View Repo ↗</text>
+    <rect x="772" y="34" width="104" height="36" rx="6" stroke-width="1" class="btn-bg"/>
+    <text x="824" y="56" text-anchor="middle" font-size="12" font-weight="600" class="mono btn-txt">View Repo ↗</text>
   </g>
-  <rect x="1" y="1" width="283" height="166" rx="12" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="102" rx="6" stroke-width="1.2" class="card-border"/>
 </svg>
