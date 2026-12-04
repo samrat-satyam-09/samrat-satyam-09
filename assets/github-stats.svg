@@ -33,18 +33,18 @@
       .area-bot { stop-color: #1a7f37; stop-opacity: 0.02; }
     }
 
-    @keyframes ringFill { from { stroke-dasharray: 0 207.35; } to { stroke-dasharray: 5.49 207.35; } }
+    @keyframes ringFill { from { stroke-dasharray: 0 207.35; } to { stroke-dasharray: 5.75 207.35; } }
     .ring-val { animation: ringFill 1.2s ease-out forwards; }
   </style>
   <rect x="0.75" y="0.75" width="438.5" height="173.5" rx="6" stroke-width="1.2" class="card-bg"/>
   <text x="24" y="30" font-size="15.5" font-weight="700" class="sans title">SAMRAT's GitHub Stats</text>
-  <text x="416" y="29" text-anchor="end" font-size="10" font-weight="600" class="mono muted">LIVE · 04 Dec 15:00 IST</text>
+  <text x="416" y="29" text-anchor="end" font-size="10" font-weight="600" class="mono muted">LIVE · 05 Dec 01:51 IST</text>
   <g transform="translate(24, 43)"><path class="accent" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></g>
   <text x="46" y="54" font-size="12.5" font-weight="500" class="sans text">Total Stars Earned:</text>
   <text x="276" y="54" text-anchor="end" font-size="12.5" font-weight="700" class="mono text">1</text>
   <g transform="translate(24, 63)"><path class="accent" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></g>
   <text x="46" y="74" font-size="12.5" font-weight="500" class="sans text">Commits (Last 1Y):</text>
-  <text x="276" y="74" text-anchor="end" font-size="12.5" font-weight="700" class="mono text">46</text>
+  <text x="276" y="74" text-anchor="end" font-size="12.5" font-weight="700" class="mono text">49</text>
   <g transform="translate(24, 83)"><path class="accent" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354Z"/></g>
   <text x="46" y="94" font-size="12.5" font-weight="500" class="sans text">Total PRs:</text>
   <text x="276" y="94" text-anchor="end" font-size="12.5" font-weight="700" class="mono text">0</text>
@@ -58,7 +58,7 @@
   <text x="46" y="154" font-size="12.5" font-weight="500" class="sans text">Public Repositories:</text>
   <text x="276" y="154" text-anchor="end" font-size="12.5" font-weight="700" class="mono text">4</text>
   <circle cx="362" cy="92" r="33" fill="none" stroke-width="6" class="ring-track"/>
-  <circle cx="362" cy="92" r="33" fill="none" stroke-width="6" stroke-linecap="round" stroke-dasharray="5.49 207.35" transform="rotate(-90 362 92)" class="orange-stroke ring-val"/>
+  <circle cx="362" cy="92" r="33" fill="none" stroke-width="6" stroke-linecap="round" stroke-dasharray="5.75 207.35" transform="rotate(-90 362 92)" class="orange-stroke ring-val"/>
   <text x="362" y="99" text-anchor="middle" font-size="21" font-weight="700" class="sans text">C</text>
-  <text x="362" y="145" text-anchor="middle" font-size="10.5" font-weight="600" class="mono muted">51 Contribs (1Y)</text>
+  <text x="362" y="145" text-anchor="middle" font-size="10.5" font-weight="600" class="mono muted">54 Contribs (1Y)</text>
 </svg>

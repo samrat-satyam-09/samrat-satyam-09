@@ -22,20 +22,20 @@
   <!-- 4 Category Gauges -->
   <g>
     <circle cx="60" cy="92" r="24" fill="none" stroke="#8b949e" stroke-opacity="0.22" stroke-width="4"/>
-    <circle cx="60" cy="92" r="24" fill="none" stroke="#f85149" stroke-width="4" stroke-linecap="round" stroke-dasharray="58.81 150.80" transform="rotate(-90 60 92)"/>
-    <text x="60" y="97" text-anchor="middle" fill="#f85149" font-size="14.5" font-weight="600" class="sans">39</text>
+    <circle cx="60" cy="92" r="24" fill="none" stroke="#f85149" stroke-width="4" stroke-linecap="round" stroke-dasharray="52.78 150.80" transform="rotate(-90 60 92)"/>
+    <text x="60" y="97" text-anchor="middle" fill="#f85149" font-size="14.5" font-weight="600" class="sans">35</text>
     <text x="60" y="138" text-anchor="middle" fill="#8b949e" font-size="12.5" font-weight="500" class="sans">Performance</text>
   </g>
   <g>
     <circle cx="180" cy="92" r="24" fill="none" stroke="#8b949e" stroke-opacity="0.22" stroke-width="4"/>
-    <circle cx="180" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="144.76 150.80" transform="rotate(-90 180 92)"/>
-    <text x="180" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">96</text>
+    <circle cx="180" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="137.22 150.80" transform="rotate(-90 180 92)"/>
+    <text x="180" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">91</text>
     <text x="180" y="138" text-anchor="middle" fill="#8b949e" font-size="12.5" font-weight="500" class="sans">Accessibility</text>
   </g>
   <g>
     <circle cx="300" cy="92" r="24" fill="none" stroke="#8b949e" stroke-opacity="0.22" stroke-width="4"/>
-    <circle cx="300" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="150.8 150.80" transform="rotate(-90 300 92)"/>
-    <text x="300" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">100</text>
+    <circle cx="300" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="144.76 150.80" transform="rotate(-90 300 92)"/>
+    <text x="300" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">96</text>
     <text x="300" y="138" text-anchor="middle" fill="#8b949e" font-size="12.5" font-weight="500" class="sans">Best Practices</text>
   </g>
   <g>
