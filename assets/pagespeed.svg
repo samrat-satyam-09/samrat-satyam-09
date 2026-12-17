@@ -28,8 +28,8 @@
   </g>
   <g>
     <circle cx="180" cy="92" r="24" fill="none" stroke="#8b949e" stroke-opacity="0.22" stroke-width="4"/>
-    <circle cx="180" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="137.22 150.80" transform="rotate(-90 180 92)"/>
-    <text x="180" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">91</text>
+    <circle cx="180" cy="92" r="24" fill="none" stroke="#3fb950" stroke-width="4" stroke-linecap="round" stroke-dasharray="144.76 150.80" transform="rotate(-90 180 92)"/>
+    <text x="180" y="97" text-anchor="middle" fill="#3fb950" font-size="14.5" font-weight="600" class="sans">96</text>
     <text x="180" y="138" text-anchor="middle" fill="#8b949e" font-size="12.5" font-weight="500" class="sans">Accessibility</text>
   </g>
   <g>
